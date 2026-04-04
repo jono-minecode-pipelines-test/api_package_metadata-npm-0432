@@ -1,0 +1,50 @@
+{
+    "type": "module",
+    "name": "17_wordcounter",
+    "version": "1.0.0",
+    "description": "this npm package give you in file how many words and how many same word and you give specific word then give you how many word in this file",
+    "main": "app.js",
+    "scripts": {
+        "test": "fileWordCounter"
+    },
+    "bin": {
+        "fwctr": "app.js"
+    },
+    "author": {
+        "name": "Sanwwar hussain"
+    },
+    "license": "ISC",
+    "_id": "17_wordcounter@1.0.0",
+    "gitHead": "e1850883b49d0af05cceabf740fa74f8bb2d0bf8",
+    "_nodeVersion": "22.8.0",
+    "_npmVersion": "10.8.2",
+    "dist": {
+        "integrity": "sha512-luRq6IefvH3TNGKSpU8mMGCfTkUX5riykjohKCcYq8SBs35bynOdayw2k8b0XBSMqSNRwntIKGt0JUGUeWZ8yA==",
+        "shasum": "df0c68b9fae2cb635bda3d63555020622c8e0e81",
+        "tarball": "https://registry.npmjs.org/17_wordcounter/-/17_wordcounter-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 1790,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIGOpNsU4zsqmJKwDPFJBqZF8jxUPTb+rDFqzJuu1MCiWAiAuCMczsd+qiVN8ZqjK0jrS1xRwutREbBkt6+KwyRyhsQ=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "sanwwarhussain",
+        "email": "sanwwarcode@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "sanwwarhussain",
+            "email": "sanwwarcode@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/17_wordcounter_1.0.0_1727529604162_0.30046188971541143"
+    },
+    "_hasShrinkwrap": false
+}

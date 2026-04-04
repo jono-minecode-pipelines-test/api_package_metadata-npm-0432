@@ -1,0 +1,83 @@
+{
+    "name": "1pif-to-csv",
+    "version": "0.0.1",
+    "description": "Convert 1Password 1pif files to csv",
+    "main": "index.js",
+    "directories": {
+        "test": "test"
+    },
+    "scripts": {
+        "test": "./node_modules/mocha/bin/mocha",
+        "lint": "./node_modules/gulp/bin/gulp.js lint",
+        "release": "./node_modules/gulp/bin/gulp.js publish"
+    },
+    "bin": {
+        "1pif-to-csv": "./bin/1pifToCSV.js"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git://github.com/joeybaker/1pif-to-csv.git"
+    },
+    "keywords": [
+        "1Password",
+        "1pif",
+        "1Password interchange",
+        "convert",
+        "csv"
+    ],
+    "author": {
+        "name": "Joey Baker",
+        "email": "joey@byjoeybaker.com"
+    },
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/joeybaker/1pif-to-csv/issues"
+    },
+    "homepage": "https://github.com/joeybaker/1pif-to-csv",
+    "dependencies": {
+        "through": "^2.3.4",
+        "split": "^0.3.0"
+    },
+    "devDependencies": {
+        "chai": "^1.9.1",
+        "mocha": "^1.18.2",
+        "sinon": "^1.9.0",
+        "sinon-chai": "^2.5.0",
+        "gulp": "^3.6.0",
+        "gulp-jshint": "^1.5.3",
+        "gulp-cached": "0.0.3",
+        "jshint-stylish": "^0.1.5",
+        "gulp-jscs": "^0.4.0",
+        "gulp-exec": "^1.0.4",
+        "gulp-mocha": "^0.4.1",
+        "gulp-todo": "^0.1.6",
+        "minimist": "0.0.8",
+        "gulp-bump": "^0.1.7",
+        "gulp-git": "^0.3.6",
+        "gulp-util": "~2.2.14"
+    },
+    "_id": "1pif-to-csv@0.0.1",
+    "dist": {
+        "shasum": "987523916491404d7ee245b02cf170496ee31603",
+        "tarball": "https://registry.npmjs.org/1pif-to-csv/-/1pif-to-csv-0.0.1.tgz",
+        "integrity": "sha512-6rUr4j3Cv41spkJ3orSsYdVnECnCs/0NjHEHfJARl1MbzD4CyBxU/pJAa1r2ULmmtYbXT2SeissAxY17zqlYDg==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDEBZRJPOhqOnX8W6cEbZ7ywltwX2A+yG0uwQm8oTsvtAIgXOfxcfqwp+PvxmR43LVot/cEaDZd5kOo2hHeqft42Sw="
+            }
+        ]
+    },
+    "_from": ".",
+    "_npmVersion": "1.4.6",
+    "_npmUser": {
+        "name": "joeybaker",
+        "email": "joey@byjoeybaker.com"
+    },
+    "maintainers": [
+        {
+            "name": "joeybaker",
+            "email": "joey@byjoeybaker.com"
+        }
+    ]
+}

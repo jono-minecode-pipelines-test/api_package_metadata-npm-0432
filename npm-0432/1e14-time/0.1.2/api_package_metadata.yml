@@ -1,0 +1,67 @@
+{
+    "name": "1e14-time",
+    "version": "0.1.2",
+    "description": "Timing for 1e14",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "keywords": [
+        "computational-graphs",
+        "dataflow-programming",
+        "distributed-computing",
+        "flow-based-programming",
+        "function-graph",
+        "reactive-programming",
+        "reactive-streams",
+        "stream-processing",
+        "timers"
+    ],
+    "author": {
+        "name": "Dan Stocker",
+        "email": "dan@kwaia.com"
+    },
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+ssh://git@github.com/1e14/1e14.git"
+    },
+    "dependencies": {
+        "1e14": "^0.1.0"
+    },
+    "bugs": {
+        "url": "https://github.com/1e14/1e14/issues"
+    },
+    "homepage": "https://github.com/1e14/1e14#readme",
+    "_id": "1e14-time@0.1.2",
+    "_nodeVersion": "10.6.0",
+    "_npmVersion": "6.9.0",
+    "dist": {
+        "integrity": "sha512-2zOjLdbVw+Bm7hNJaiPbjOVkS6IzaVL3tAdD4i+95qFtYBUUb4yUXDgW9C8G2gJmIeX7gddH86AxJ+N53/wdCg==",
+        "shasum": "07baa318f994e965795ee43d35f8b4263afc742c",
+        "tarball": "https://registry.npmjs.org/1e14-time/-/1e14-time-0.1.2.tgz",
+        "fileCount": 15,
+        "unpackedSize": 5959,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJclrrWCRA9TVsSAnZWagAAID4P/29ekELOdAFN737sup+X\nJPQqZ9w2rZN7tTje+xtvazULq6nyz0hJ1BsF9ElN98RMor0SYz6MdMeebK8A\nRjhE4zOn22gsXBGe3DaaNZc3r7wDQFS6oFx8AjEpMxfb/DyiRBGMgcviQFcr\nbwWk56+ECzaGeQfAL9O+22Lj7RU3ezsl2240FPMC75VOVTmDuozR3kOvEC8I\nsIpEDYxcaJyTvOOXaUT6hkns+kdbc+5N3T1PuUCIwBIuJwMUZxHPXJhGM7k5\nkCd7KtB74ex6178kZ6k6EtmDEC+v6H/1mt2ZvmfIYtcOb0aBU0zeYJjNtuJU\nmTZ28J3C3H/ydyrfNwNFDK5ivJAxEcytY7kydEjvxsxsOnY8s6xOaZRUsrNK\nqp6T9MXm0PIY8i2EnLm2mJzFk9zZHZfzFbihm8t019kv3zO0fiINkf4R1epx\nZhcML46ZRQ7JyZrrIQhtyF8igmygS7HfFaRKhB6U1V3nN92T7lTVHM4W0aCC\npFffItXIgyrexXzn2Ul9LZhhWX2d0IbRb+MxX/MzJsdq/F3cZ1aDOyeWqgwH\n9RC3T3l7o1YdR8LM9K5a8OkpOA3s1NdZvrUhVxrcsKG/vACrua1sm446LFeS\n4CIOnw1X3/r/r2L627RC/q9UCpLDvgJefOBR74j7kMVDwRNCNRQ2MzreuqIH\nHqj1\r\n=vuZV\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIEMnt7rfFwZJJJBI4cu/nDpqa/R2OUzUUoeJxLhz9h4/AiEA+yNkyey5oRKvLgk+EQx+Y7YzpQ79ScWaOu+54xMN1TA="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "danstocker",
+            "email": "dan@kwaia.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "danstocker",
+        "email": "dan@kwaia.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1e14-time_0.1.2_1553382099288_0.9289593594668561"
+    },
+    "_hasShrinkwrap": false
+}

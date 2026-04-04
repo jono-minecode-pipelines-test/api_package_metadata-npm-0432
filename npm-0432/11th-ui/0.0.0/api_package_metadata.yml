@@ -1,0 +1,91 @@
+{
+    "name": "11th-ui",
+    "private": false,
+    "version": "0.0.0",
+    "type": "module",
+    "types": "dist/main.d.ts",
+    "main": "dist/main.js",
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc -b && vite build",
+        "lint": "eslint .",
+        "preview": "vite preview",
+        "storybook": "storybook dev -p 6006",
+        "build-storybook": "storybook build"
+    },
+    "peerDependencies": {
+        "react": "^19.0.0",
+        "react-dom": "^19.0.0"
+    },
+    "devDependencies": {
+        "@chromatic-com/storybook": "^3.2.5",
+        "@eslint/js": "^9.21.0",
+        "@storybook/addon-essentials": "^8.6.4",
+        "@storybook/addon-interactions": "^8.6.4",
+        "@storybook/addon-onboarding": "^8.6.4",
+        "@storybook/blocks": "^8.6.4",
+        "@storybook/react": "^8.6.4",
+        "@storybook/react-vite": "^8.6.4",
+        "@storybook/test": "^8.6.4",
+        "@types/node": "^22.13.10",
+        "@types/react": "^19.0.10",
+        "@types/react-dom": "^19.0.4",
+        "@vitejs/plugin-react": "^4.3.4",
+        "eslint": "^9.21.0",
+        "eslint-plugin-react-hooks": "^5.1.0",
+        "eslint-plugin-react-refresh": "^0.4.19",
+        "eslint-plugin-storybook": "^0.11.4",
+        "glob": "^11.0.1",
+        "globals": "^15.15.0",
+        "react": "^19.0.0",
+        "react-dom": "^19.0.0",
+        "sass": "^1.85.1",
+        "typescript": "~5.7.2",
+        "typescript-eslint": "^8.24.1",
+        "vite": "^6.2.0",
+        "vite-plugin-dts": "^4.5.3",
+        "vite-plugin-lib-inject-css": "^2.2.1"
+    },
+    "dependencies": {
+        "create": "^0.5.4",
+        "storybook": "^8.6.4"
+    },
+    "eslintConfig": {
+        "extends": [
+            "plugin:storybook/recommended"
+        ]
+    },
+    "_id": "11th-ui@0.0.0",
+    "gitHead": "815bbd3abd02520690d79ebed43dce9f2aef1232",
+    "_nodeVersion": "20.18.3",
+    "_npmVersion": "10.8.2",
+    "dist": {
+        "integrity": "sha512-8Sfbv/IJWFOxA/pbfGl9GevTfm/APX6274IhU0HeG+LL/2Fxbeu5s8yMztN48CtpTj+3QVxV72rJ4d+4L9WWEw==",
+        "shasum": "79af88e404ae263bb430c72ab30a4903fe801196",
+        "tarball": "https://registry.npmjs.org/11th-ui/-/11th-ui-0.0.0.tgz",
+        "fileCount": 10,
+        "unpackedSize": 5657,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEQCIAX26OCJb5Nn7axtNDc9jkvEYRTzO3jyurcSu/kSQrv3AiAZ4YfjH3mWFCAyu7rxTli2IKaZkzIxAL4PdEACK/nSYw=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "aidar141592",
+        "email": "a.gafiiatullin@11thestate.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "aidar141592",
+            "email": "a.gafiiatullin@11thestate.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/11th-ui_0.0.0_1741716098276_0.7141783307330463"
+    },
+    "_hasShrinkwrap": false
+}

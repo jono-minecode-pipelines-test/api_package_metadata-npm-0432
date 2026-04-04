@@ -1,0 +1,47 @@
+{
+    "name": "182-6run",
+    "version": "1.0.0",
+    "author": {
+        "name": "phong"
+    },
+    "license": "MIT",
+    "_id": "182-6run@1.0.0",
+    "maintainers": [
+        {
+            "name": "thiencotrilien6688",
+            "email": "thiencotrilien6688@gmail.com"
+        }
+    ],
+    "dist": {
+        "shasum": "780c3a6f92d0b5404811363af3942d4fea6d4018",
+        "tarball": "https://registry.npmjs.org/182-6run/-/182-6run-1.0.0.tgz",
+        "fileCount": 22,
+        "integrity": "sha512-su2vPo6L3VQbuiqZTN9tSKAAq5gQy/07TGIOy1bspSxRDxnbec87YCzWLH/D6vLorSlHVTvc48Db/dDNyAl/+g==",
+        "signatures": [
+            {
+                "sig": "MEQCIDkmyr22/f4sDOe97SggSBTqzehqTBFRE8bhk0urrPxfAiADUyQcVTIgrmxlW5CMuFPCZHSdSyePFxfJj8SctwbJJg==",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 787877
+    },
+    "main": "index.html",
+    "_npmUser": {
+        "name": "thiencotrilien6688",
+        "actor": {
+            "name": "thiencotrilien6688",
+            "type": "user",
+            "email": "thiencotrilien6688@gmail.com"
+        },
+        "email": "thiencotrilien6688@gmail.com"
+    },
+    "_npmVersion": "10.9.1",
+    "description": "CDN static assets c\u1ee7a PhongChan - 182.run",
+    "directories": {},
+    "_nodeVersion": "22.12.0",
+    "_hasShrinkwrap": false,
+    "_npmOperationalInternal": {
+        "tmp": "tmp/182-6run_1.0.0_1750923471543_0.4903607059933912",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

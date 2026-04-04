@@ -1,0 +1,46 @@
+{
+    "name": "1824_rtyr",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1824_rtyr@1.0.0",
+    "_shasum": "2ff0c45e6040f57f1eb9d8efd47eeab7b2a63678",
+    "_from": ".",
+    "_npmVersion": "3.10.10",
+    "_nodeVersion": "6.10.0",
+    "_npmUser": {
+        "name": "aguoguo",
+        "email": "1399641164@qq.com"
+    },
+    "dist": {
+        "shasum": "2ff0c45e6040f57f1eb9d8efd47eeab7b2a63678",
+        "tarball": "https://registry.npmjs.org/1824_rtyr/-/1824_rtyr-1.0.0.tgz",
+        "integrity": "sha512-SZBqZ8NRc4fVca6JfmWJM9+NftZbWl+zsTRhxIkLVhKKiD8qkAKmW0J/HQFMp43O1e7HD6kQJGfUkI2w8+eu4A==",
+        "fileCount": 2,
+        "unpackedSize": 221,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJcfcedCRA9TVsSAnZWagAAoO0P/3Y32DBd/13ZOY3DdH56\nc2aYBMJczmlCZ5By4UTO4mI5rrJhNGayG9eH/fZWWrGijklA81aneAVR++b9\nXjMCJ47iLbZVJI1vHQOJwmlNNCf60kynApO8Y41A+QVmQdj0EBI6SqYPFA6G\ngpIRqNTrL0fp+1b4T2iqghLPTJZkChexvbub5MjE0d6bFUU1muKdKHpCg3pS\nvu+NcaFlegDqrdMl5dfEVcaGRFrqi+rOKsc3ehVMAdBEDgGmG+EeVNQ2K1zS\nd9DYBGjvDD3mrrYo0S4WqTfx59Im24XLkEvn3cyVzdbtinizOoWhQjXJQ5Gb\nDLxjqSRBGlM22xLeokZ9Av0uhYpDkmUjR+Jc+omO0Qgvh7hZXcntG1obiMdB\nmniaXFn9yhV9iIIYEUATCOFqgQhBiPxQPekZdocuTQoJZccRoGqDn6BebML5\n8CElqI0JolNwB0/XMClyQcK9/FhThVibT3SxEMeDjIBoVEihBHsmML+yibd5\nTKMSwp4GkKeM85pojzrUL5jH1Yb8ev7mnIB+AEtNB/DsqfpFsqZNQhLZ/j5t\ncieGydGUbA03I0y//GMYFI1LPoEMtwY0HE1Gw+7yz60GpQr8BHXZgyF7nNQi\nc1OaGyHacvisxcYhF7ZGUs74JgtTw5RjVZ+S4dQV6flmi/kUT+gKIoskuhIk\nKaGw\r\n=6yL2\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIEmqNihI0N1LCYd8jnZ8jiZtrdjFXmdS78Ow3xMz8MfSAiAj1QYGSvvM9/GNI+ss4Htr2P/8/61Jb5HMmg4uibSXbQ=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "aguoguo",
+            "email": "1399641164@qq.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1824_rtyr_1.0.0_1551746973014_0.9357670000149336"
+    },
+    "_hasShrinkwrap": false
+}

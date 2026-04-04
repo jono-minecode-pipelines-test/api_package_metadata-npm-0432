@@ -1,0 +1,94 @@
+{
+    "name": "1fe-config-viewer",
+    "version": "1.0.1",
+    "description": "View your Tailwind CSS config file...visually!",
+    "author": {
+        "name": "Eugen Guriev",
+        "email": "gurievcreative@gmail.com"
+    },
+    "scripts": {
+        "serve": "node cli/index.js -c tailwind.config.sample.js & vue-cli-service serve",
+        "build": "vue-cli-service build",
+        "build:docs": "npm run build && node ./cli export ./docs -c tailwind.config.sample.js",
+        "prepublishOnly": "npm run lint --no-fix && npm run build",
+        "lint": "vue-cli-service lint",
+        "test": "echo \"No test specified\"",
+        "version": "npm run build:docs && git add docs"
+    },
+    "bin": {
+        "1fe-config-viewer": "cli/index.js"
+    },
+    "keywords": [
+        "tailwind",
+        "tailwindcss"
+    ],
+    "license": "MIT",
+    "engines": {
+        "node": ">=8"
+    },
+    "dependencies": {
+        "@koa/router": "^12.0.1",
+        "commander": "^6.0.0",
+        "fs-extra": "^9.0.1",
+        "koa": "^2.14.2",
+        "koa-static": "^5.0.0",
+        "open": "^7.0.4",
+        "portfinder": "^1.0.26",
+        "replace-in-file": "^6.1.0"
+    },
+    "peerDependencies": {
+        "tailwindcss": "1 || 2 || 2.0.1-compat || 3"
+    },
+    "devDependencies": {
+        "@vue/cli-plugin-babel": "^3.7.0",
+        "@vue/cli-plugin-eslint": "^3.7.0",
+        "@vue/cli-service": "^3.7.0",
+        "@vue/eslint-config-standard": "^4.0.0",
+        "babel-eslint": "^10.0.1",
+        "core-js": "^2.6.5",
+        "defu": "^3.2.2",
+        "eslint": "^5.16.0",
+        "eslint-plugin-vue": "^5.0.0",
+        "sass": "^1.26.10",
+        "sass-loader": "^9.0.3",
+        "tailwindcss": "^1.4.4",
+        "tailwindcss-dark-mode": "^1.1.6",
+        "vue": "^2.6.10",
+        "vue-draggable-resizable": "^2.2.0",
+        "vue-intersect": "^1.1.6",
+        "vue-template-compiler": "^2.5.21"
+    },
+    "gitHead": "66dd2600aa85b67d829108f2aa30548e8c97b610",
+    "_id": "1fe-config-viewer@1.0.1",
+    "_nodeVersion": "16.14.2",
+    "_npmVersion": "8.5.0",
+    "dist": {
+        "integrity": "sha512-l6meAGswBkqVzU8zAXAB3L0Zz5e/YlJ+wZtUqTnY2YiEsG1/erwD07L2TuSj4pqLoFG4YKFq6Zr+VitvW4qvsw==",
+        "shasum": "df2c9b23bdfcecf75c6e3b255aa782a5ab254fae",
+        "tarball": "https://registry.npmjs.org/1fe-config-viewer/-/1fe-config-viewer-1.0.1.tgz",
+        "fileCount": 13,
+        "unpackedSize": 1326069,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDGMaU/Z7k5Yd4wrbFMD4QfUgEN3rvZ8xGUciVA6oYWxgIhAK74Xq8tNP9fxoafpimRp4cfFiusaRUlWQAykWMn3EGk"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "therealguriev",
+        "email": "gurievcreative@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "therealguriev",
+            "email": "gurievcreative@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1fe-config-viewer_1.0.1_1703805337964_0.9653683028445701"
+    },
+    "_hasShrinkwrap": false
+}

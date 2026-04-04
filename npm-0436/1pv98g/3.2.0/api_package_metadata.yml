@@ -1,0 +1,45 @@
+{
+    "name": "1pv98g",
+    "version": "3.2.0",
+    "description": "1pv98g",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "robertrodriguez39si"
+    },
+    "license": "ISC",
+    "_id": "1pv98g@3.2.0",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-Lo+JBYbUMBuVHX6lViEPot9ERBcMcdeLdq50bWJvtVccC3c0A71MCY7y751rj/npqIhEm+Z1S1TlPXNfJjTKIg==",
+        "shasum": "ee4eb6d7fdc6475a41dba0c250470b9c7cd797c8",
+        "tarball": "https://registry.npmjs.org/1pv98g/-/1pv98g-3.2.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 771,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDgbxQu7CiZk95+a96vHSDr09W5GRl4Pm6ADZXlevHeawIhAOlSIKpFZdL8JkxakIRv9WJpnkCfT2PIXVZnfKNk7P5L"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "robertrodriguez39si",
+        "email": "robertrodriguez39si@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "robertrodriguez39si",
+            "email": "robertrodriguez39si@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1pv98g_3.2.0_1683314677565_0.8890247093117529"
+    },
+    "_hasShrinkwrap": false
+}

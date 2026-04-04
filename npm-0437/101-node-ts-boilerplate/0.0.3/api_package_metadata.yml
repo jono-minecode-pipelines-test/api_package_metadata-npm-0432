@@ -1,0 +1,58 @@
+{
+    "name": "101-node-ts-boilerplate",
+    "version": "0.0.3",
+    "description": "",
+    "main": "build/index",
+    "typings": "build/index",
+    "scripts": {
+        "start:dev": "nodemon",
+        "build": "rimraf ./build && tsc",
+        "start": "npm run build && node ./build/index.js"
+    },
+    "keywords": [],
+    "author": {
+        "name": "SumitK"
+    },
+    "license": "ISC",
+    "dependencies": {},
+    "devDependencies": {
+        "@types/node": "^16.11.11",
+        "nodemon": "^2.0.15",
+        "rimraf": "^3.0.2",
+        "ts-node": "^10.4.0",
+        "typescript": "^4.5.2"
+    },
+    "_id": "101-node-ts-boilerplate@0.0.3",
+    "_nodeVersion": "14.17.6",
+    "_npmVersion": "6.14.15",
+    "dist": {
+        "integrity": "sha512-JhkBJxEfE53hvybtpmisibwIVE5QAKbR680+ZyMJ3sfazo7oG/3zn6lziUxJqA/77iOSOVcgBf0MC7e6JaJshw==",
+        "shasum": "6914dfcd466c52da68b1251c72e407f40881c3c2",
+        "tarball": "https://registry.npmjs.org/101-node-ts-boilerplate/-/101-node-ts-boilerplate-0.0.3.tgz",
+        "fileCount": 6,
+        "unpackedSize": 1319,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhrObVCRA9TVsSAnZWagAAVMMP/Rlo9or3RMc0FYOEV/Ru\n4vMLb5eEAEkKi2gQj+/m8P+VV9TSyczRoapyniJu22dPpuqh+kXHJ3DWdy4o\nile66JhKWDvA50IXLN6GdCbPVbbsuyRsKKG+Rx15dqrd53QrpmdX2FD3cyN0\nc0zPKxhe2Ly2CFfMXBaPEHX90Z44QR757nAvRyjKxP+5MjJlpVYCK+kzyVfj\nO0ce5lT7s5+2hJxYdFk1GrjdKBnvkb8Sg/dLXfXjeDflCXpHz4apcFQGA6L1\nacVn1o1+xp2FACrnWufoR1y80pS74G0vCEWW1MSz+83+y1GEwK49azf5qqAa\ngii6Mu8cxFL7CmkGyDtvpAQRUfjydzIw10rBBjeqxm+KPlYiosei1uGKamv2\nG55V612oE8jRMCrzdFbwOqxQ8yeErpLl8ZWesbN1XIJSD8GfwGveBPiFHNIF\nq/fAEgyZaMJulpJEK4U0rtXN1uH1/dfoIr0Any7lKlm/Fy1HF2DH0IBQdCoX\nepTo1R8zfQvNiNg13I0zF+GLg8pG93HOug00vMUakEnaEHMAuXP4oXMGii0f\nhsuu0vbCwQN8isFSOyKyRGY/gThT0lpI8ERDBkAasWqaL8zFxZesblM9NQTO\nzxPfyYCHukjFOlRtJ1eV60we5F9rj5+hpXGd1YA0nRJ1Vh3UAqFOs2GaV/4k\n8euZ\r\n=CmTP\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCICtwpb8pQcfarXsfcr/G4pMSgDXboDSyKnlLUFhnQWApAiEAjXkBBD53c1vdNI5GP9adHSQeDPr3SC3Ejpsz7+YANW8="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "synergy2411",
+        "email": "synergy2411@outlook.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "synergy2411",
+            "email": "synergy2411@outlook.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/101-node-ts-boilerplate_0.0.3_1638721237797_0.6028892980834077"
+    },
+    "_hasShrinkwrap": false
+}

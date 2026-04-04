@@ -1,0 +1,57 @@
+{
+    "name": "1e14-time",
+    "version": "0.1.0",
+    "description": "Timing for 1e14",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "keywords": [],
+    "author": {
+        "name": "Dan Stocker",
+        "email": "dan@kwaia.com"
+    },
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+ssh://git@github.com/1e14/1e14.git"
+    },
+    "dependencies": {
+        "1e14": "^0.1.0"
+    },
+    "bugs": {
+        "url": "https://github.com/1e14/1e14/issues"
+    },
+    "homepage": "https://github.com/1e14/1e14#readme",
+    "_id": "1e14-time@0.1.0",
+    "_nodeVersion": "10.6.0",
+    "_npmVersion": "6.8.0",
+    "dist": {
+        "integrity": "sha512-OAO5uTiGam3IVH2vVyE+tchB7HtdfNM26a7NmfNCA6mzIhzPLatWG+a7sxtmlVNlhrKYGs0k++NoFE7RC2cTLg==",
+        "shasum": "500f8339f77faf94a915b8127e0381e4c9b8e989",
+        "tarball": "https://registry.npmjs.org/1e14-time/-/1e14-time-0.1.0.tgz",
+        "fileCount": 12,
+        "unpackedSize": 3345,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJclCM9CRA9TVsSAnZWagAAzNMP/0aR/iniKZVPpFvMbzJ0\n1Y+48V/v9v9pu5Md246P+2jI+Q8QGtPh6VbjTT30vWA0msfkDg1rwjH9BmSM\nqf3NOuHYo0F8vm5mQ0zNsSzw9Bpel+aorxTQteK+E0cUk+HUqOuNcxheTyVL\nN6GSr/SnFUtiwFM0wrYmNzoiirPVmOHZh6msGqF4s1uk2bixXjdQuPmW6CN4\nU47Np5PCFa7TY2e1JRBbeyTvzRrlijlbUKRkMUO6FKcgS8VoY5P4/QzEdtb4\nMHeqvDJZ+3y+m1WMKkVksZFCAoa3RLYIzbazgrgKu17r1rd0gnTJ0zK2/emY\n4rxKgdUEyINzzE0pWgelRiEE5gFYFSRnulceI7bORdtRCswtdC7f0PfyxtZw\nxZF2wp10EdlBnHK8wTslxfrn5lgaq4/X77K+flv+4NtJUMnR+G0cFC6qWgD+\n3bqCBi6nlOcHNOBSsR0nlb6a0DQdscsil6gcl17956/91VPbpeos/3u5a9+a\nYGLpn3HNUBYfN+02iAfIJtIBegg++y59lrdqgqLg9G02Lc7ktC5eNlO/spHn\nJkT5ONApS4gCL5dMn0JwwYZ8lb4j1p895kICyvJAarC0iiuzxuY6e5P7vVrV\nRc22iUFpIQpNZMjPqD0jBXup28CX2HublGNT2ugqQujjE+6FFLzRAUePmmah\nE8Jq\r\n=86qx\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIGw0TFLx86bF1xvC90gZN6q/XHBNaLY5j9X6yFe36UYeAiEA3TbLVy74cywBNRtoyKJ2A1Zd33gUuvbOjAKHa+3vwBc="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "danstocker",
+            "email": "dan@kwaia.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "danstocker",
+        "email": "dan@kwaia.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1e14-time_0.1.0_1553212221219_0.2220769067603976"
+    },
+    "_hasShrinkwrap": false
+}

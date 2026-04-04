@@ -1,0 +1,45 @@
+{
+    "name": "1eyqlx",
+    "version": "3.0.5",
+    "description": "1eyqlx",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "johnmoore26rg"
+    },
+    "license": "ISC",
+    "_id": "1eyqlx@3.0.5",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-mjOPhpnJwMGlJIiO27Ou/LR9aFY9AhLR3EPsFD+RbqYba4vKjblKk7ri0DUqcboFv+s1qWbjbN9BrvWHTncnOA==",
+        "shasum": "97ea6849d854dce83ca30b2bf2124a7237b1cf5d",
+        "tarball": "https://registry.npmjs.org/1eyqlx/-/1eyqlx-3.0.5.tgz",
+        "fileCount": 2,
+        "unpackedSize": 759,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCtT3Crrko3U0Q750Hg/W59NhGflN9h36imSku+U7xcdgIhAN+tnrLnZ3K3FIsizDEmw3Ka8W5hNFK6lHei/T9EUjpa"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "johnmoore26rg",
+        "email": "johnmoore26rg@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "johnmoore26rg",
+            "email": "johnmoore26rg@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1eyqlx_3.0.5_1683376693398_0.0802736545350844"
+    },
+    "_hasShrinkwrap": false
+}

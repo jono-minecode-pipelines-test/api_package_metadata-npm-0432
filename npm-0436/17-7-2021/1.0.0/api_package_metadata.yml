@@ -1,0 +1,49 @@
+{
+    "name": "17-7-2021",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {},
+    "devDependencies": {
+        "@types/node": "^16.3.3"
+    },
+    "_id": "17-7-2021@1.0.0",
+    "_nodeVersion": "10.19.0",
+    "_npmVersion": "6.14.4",
+    "dist": {
+        "integrity": "sha512-fUY/llUKeM2qtCMp6HZyyu6W5YXFoFVS7mYQjW0M8J7EDNEKAfQPKIl+sNxZRFt5NNOlAEiuvdiOWntiZoJuJA==",
+        "shasum": "ca8105d18197692fc05877e1720b2b2aba73400d",
+        "tarball": "https://registry.npmjs.org/17-7-2021/-/17-7-2021-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 505,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJg8xARCRA9TVsSAnZWagAAE6kP/2weLPW0+3Y11NPHMDFb\nxkbzymqv+JGm2CnTXFZ6JMlfSKSPIcatg8lHflRLiNTSyJcskxkGXBO77WBt\nXM0kqMwoMtgkZk+FFRnd4jXk6oGCVhJDGbRHT4IWATOElmZFJ85kGc2VLuPA\ngKWE5Boxg/NzFNKkzUmwdU/NvOf3DuzTiZzGS5aYVD4o7PUhTL3SK8kzqcv9\nDVDlfLKEsXH906NnLfb2+SIjMZ+3pmxbq5QKKfrIbSLz0cVuLXKtng187SyH\nIG6tO2AEAr8e2AUeyvIYox8wHu79vKPufoKDJS8tnD0gr2h/v7EWdCPCOMPB\nweXOKawnHS43XNkn9VSTzYgeq7OZO7TxuXrvWlDI0bDRWcPssjqy94GBMnOU\nzt0zbkyJViBmdKDAjEjyuPdPPB2hih98vnnzlYWMZoFrTHTXqGSVus9mORKK\nr/7GeQZt+AhrC37lD3PRXebGE4XlDKnT35i1RXVqde/3fMPrxjp5xAE4ZPLm\nlgMs8PhvVXswuc9qusdywFwwrOCyC+mDNMtUmiPOyjU5YIlpClcBfQ/cL43n\n2x2hjneJuWu9qFB9GqSZGP9qLNov/wJ/MMMe9wWPOp09I/3buxpg5rKPwMXx\nFjOI96/cnsPI+7MDZOVtnPTh3oXN2EaQPAK6x4FnkGMG2DZVbWv0NvAn6kre\noGDK\r\n=eioM\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIDNvwE16FWvbQHq5qFUAR8WcgMbSkoKkDpqsTFWSN8hpAiEApXbmhudsiYASPz+cxKEkd+7I50tplCKwh0ca6RRqxC4="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "smashhar",
+        "email": "syed.muhammad.ashhar@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "smashhar",
+            "email": "syed.muhammad.ashhar@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/17-7-2021_1.0.0_1626542097410_0.35803856601220563"
+    },
+    "_hasShrinkwrap": false
+}

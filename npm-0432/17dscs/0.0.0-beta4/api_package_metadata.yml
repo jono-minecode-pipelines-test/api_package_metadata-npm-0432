@@ -1,0 +1,83 @@
+{
+    "name": "17dscs",
+    "version": "0.0.0-beta4",
+    "description": "17 data simulation components",
+    "main": "dist/Dscomponent.js",
+    "module": "dist/Dscomponent.js",
+    "directories": {
+        "example": "test-demo",
+        "lib": "src"
+    },
+    "scripts": {
+        "build": "rollup -c"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/17dscs/17dscs.git"
+    },
+    "author": {
+        "name": "17dscs"
+    },
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/17dscs/17dscs/issues"
+    },
+    "homepage": "https://github.com/17dscs/17dscs#readme",
+    "devDependencies": {
+        "@babel/core": "^7.10.2",
+        "@babel/plugin-proposal-class-properties": "^7.10.4",
+        "@babel/preset-env": "^7.10.2",
+        "@babel/preset-react": "^7.10.1",
+        "@svgr/rollup": "^5.4.0",
+        "babel-loader": "^8.1.0",
+        "babel-plugin-external-helpers": "^6.22.0",
+        "babel-preset-es2015": "^6.24.1",
+        "babel-preset-react": "^6.24.1",
+        "css-loader": "^3.6.0",
+        "rollup": "^2.16.1",
+        "rollup-plugin-babel": "^4.4.0",
+        "rollup-plugin-commonjs": "^10.1.0",
+        "rollup-plugin-filesize": "^9.0.1",
+        "rollup-plugin-json": "^4.0.0",
+        "rollup-plugin-node-resolve": "^5.2.0",
+        "rollup-plugin-peer-deps-external": "^2.2.2",
+        "rollup-plugin-progress": "^1.1.2",
+        "rollup-plugin-replace": "^2.2.0",
+        "rollup-plugin-url": "^3.0.1",
+        "rollup-plugin-visualizer": "^4.0.4",
+        "style-loader": "^1.2.1"
+    },
+    "gitHead": "f38fead7a0f0a7804358f61d7c1677af8c622031",
+    "_id": "17dscs@0.0.0-beta4",
+    "_nodeVersion": "12.14.0",
+    "_npmVersion": "6.14.4",
+    "dist": {
+        "integrity": "sha512-OEeodHW8UJ6YbQJNjgQvYfG+FaxBbZ2v227PLYiXHVbKsvGU7gZlY5FXD9fkkZ22ea9sZGvONtZwku7Gvj8zLQ==",
+        "shasum": "ae53c5a0eb814ad709b3959383650584bdf3ba6a",
+        "tarball": "https://registry.npmjs.org/17dscs/-/17dscs-0.0.0-beta4.tgz",
+        "fileCount": 15,
+        "unpackedSize": 48287,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfEHdHCRA9TVsSAnZWagAAnGIP/3PdMYcolNitYrt76NLa\nBkSYAzRxj2DQ2HIZ0S55OPjY9ZRTJ9R6qzg9fXvzdjk4M6eS/aN4q4ThTaJn\nNmUpV1/BDOFmsOV7yeCi2VPRpZFP5y4dxfAzs9Ta87l2zNSwSUxjLX38k0m4\nE2pOdPOtbjEteNMwyVn+COwaJ5q3efshdisFLqQ4XPciPdO7SDWZFb/GO9Ft\nRTHlDMMQ6pRii11OVkAIO0A6we8EWfnX6Uy4JnplIWdiFmFUIui8nSrqcxwu\nesQhluIU1Y7DFuANQn/dIV00dqpa89TlXDE+7bd/dBnqxkncTlLh9Wtj1y68\nWwa4dxONjC4kqcdp9OBMmRySljTXTv9v/yBRWXyllurQOWDu8UADkowTtMVT\nBRc9FIFWkTo2u7PVmtClwFp8NUF7mDMsoPKZfW1EeM8SoibYh7dpHrAJfGL7\nl5xZoFcrjKb+mP3YA54MCM4Guvm1MgHoe1074kgTXnXnlFutz1Q3cF1oVXNu\nI7Q13QtmJbEOZSqKhrjcrBm5RYCH18jxoHmcE3kdV/VWtDftiTS6HSo8jUvo\nId16Es0qRVrJSh7tLWdh4i48JgM6aUF7S+anRtSZMAytmv89geL2MvjEJxpz\n5TuY3t//FVwZRjRcsa1RmAQIW1FAE1R7OQKAUwvrs7rhGPefjipsqxbKnt9c\n6P5Q\r\n=bND2\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIC0rp2ci3bgVIfmnbd5lJ+YpA+5OA20Jaq5tQfAbs+dSAiEApaDsjMbAvyHpBjh0fFDQHYuR3yn7W5rlpZfBsyWHYJs="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "taenykim",
+            "email": "kimtaeeeny@gmail.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "taenykim",
+        "email": "kimtaeeeny@gmail.com"
+    },
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/17dscs_0.0.0-beta4_1594914631452_0.5227021205328801"
+    },
+    "_hasShrinkwrap": false
+}

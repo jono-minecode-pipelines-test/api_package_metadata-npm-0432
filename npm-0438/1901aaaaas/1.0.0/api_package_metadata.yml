@@ -1,0 +1,49 @@
+{
+    "name": "1901aaaaas",
+    "version": "1.0.0",
+    "description": "\u8fd9\u662f1901aaaaaas",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "itit"
+    ],
+    "author": {
+        "name": "zhang"
+    },
+    "license": "ISC",
+    "_id": "1901aaaaas@1.0.0",
+    "_npmVersion": "6.4.1",
+    "_nodeVersion": "8.15.0",
+    "_npmUser": {
+        "name": "hardengzd",
+        "email": "2690872599@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-Rit2jDsm8f9NmrAvhFMaHfnTooExDwuMnk0roXDtUoIOfLyZRWQohOnq2WcJ7ZOYWOp6jUUbCV2k5kp8crCXIQ==",
+        "shasum": "d8b44f8de9e960c771c3b45aa0d5a69d0d391d68",
+        "tarball": "https://registry.npmjs.org/1901aaaaas/-/1901aaaaas-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 582,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJdG1T8CRA9TVsSAnZWagAA0NAP/1XfBky+k/rUvB8awEe1\n7tCLZx6ee66PDIPMcYn8Z+MW3oW/ntAb+pPwZLKyxbhc63TeLY3DEHPIwona\nTl8Oc+DfK3Gn/7XzhlBuHh9lz8aEXmGGUrY0jR18eaBs/5TMXfcHWQIstAFc\n1OCTpdHgv8UbZ1bSdP8OgARXADhBg+yCyxoAdlSyFqMMcYXE4mxgtSk11byU\nuMQmcldGb2Xm7Gs5OIvx89iKU5ZCJ2aCGT29uNhgm2bYJ4xVvdGUniFCEa7M\nfnTBkaIoq8/tKb/mOEJ+gPbvQR4MgHRkLsYqcZR5zkrvHyMcHwcIFH1qi3V2\natCvueM3ZnOn/80R4joOKpEkTCiaXnQebSRBtBCPZHy1segX2kSlMHRyuGPb\nNE7v5o/bT7MluLhC9OOr/swA0Z/tWlaQxdl01jZPgYwO/KonbDPxkxNo5URY\nkydUSvk7QyUQkVzZ8o+2Y4PYDqC/dAIftXZopSexE/SzAwIaQbINGdfKpxtN\nLGEHTwVyOE3gH3C3dVKtP4epnIaRrEuMFMD1fd5oN9KbXmRcORiCAmEGOj/W\nDoNTWNPkVcZht3DJGVs0WcmuPtWG6xReky5xtcQ0KGjfd8xbxiFPJ8RKAapR\no5yWMOOQFk42W4ByfN+a9I00OEzB3TwghROJa8IXn3VgcKyya/P1ROiHetw9\nVKHm\r\n=PorK\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCB8z7pMZdpFAceXixmFDXQc+v1DHiEuRImNmFaQjUz9wIhANvEp8YInBN8q0nK0GBDBqgjWgHFYPOMOKnI8EL4ZMbl"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "hardengzd",
+            "email": "2690872599@qq.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1901aaaaas_1.0.0_1562072315677_0.41121790330928887"
+    },
+    "_hasShrinkwrap": false
+}

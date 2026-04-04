@@ -1,0 +1,45 @@
+{
+    "name": "1903_mjn",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1903_mjn@1.0.0",
+    "_nodeVersion": "10.15.3",
+    "_npmVersion": "6.9.0",
+    "dist": {
+        "integrity": "sha512-rVprUDbrMWabcle4/3xFls8irv/ZZ82Kv8DBhKS4mXUbmfoAHxUR06ZZEVlTcq12FQwnIYD6g/cPe8PjjftCng==",
+        "shasum": "2330f88c858c48293f98e59c71c97897145fd1e7",
+        "tarball": "https://registry.npmjs.org/1903_mjn/-/1903_mjn-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 961,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJc/5qyCRA9TVsSAnZWagAABboP/12XlMgXjdQaAR8Py54X\nye7qHlp3SfL1cEEZcLSpOLfH4FuKq6Ppso3xii9IMOGLcLAzJcNvForNTYx1\nqf1DdejgQjB0g8Y0/5TVWnzdRHo2JmVSL7Si9wXLBPJQmuGqYzNmFYSoCru2\noyMmca7fzpSvlZx6m3cZlT5iCZ3vImueA9SeggbWDU6rr2rGxQuEKaKLkvxx\nOiZr1ZXVaw7V5G7sNIlyukU19FDD4kXByBFXsoXhPqVPnt+F/DhCEt4jQkBI\nOuYP/9+weSkhUgKQQ7/a3DCTmcjBppeFq4S7ACCz4fOfF2t39TnZCL9TGpT3\nZ1b7z2JapNSvePjPqPE8JrFau2Ts5cqHHTnEImmO/01czR6MrwHrdach2Od+\nJQPN0vxOIrZ0RGptR6OPNXPl3QygNtQuUnSNm5ESi3RFHqvW+LCzkPOBDRpY\nx7ef9yxtkSBY3cP9dHY6oD89XDdAl2gIiXVKvEXh9C+W7HzclhhdKwrp5DY5\n9nP9EMpA7vR1ihtq8mEgKBluzG+QVRXfzKzPtd8fpaz/cOWS6aoBrOOehrgI\nBMwAT6Wc6c4aUX/onpR0wTRPF3c7mM3P+XJiAiUVc0NiIRVrJhJK06tqSrNN\nBIhmMdPbdhysBA7xz+JFoHiduNPpMnKLXhDeJhn/yuZ88r3ZCK0EUT4LdgpG\nSKKx\r\n=F7fP\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDTK5biDtVqdFE1ffaXRgdnJqpcNICm/lbhLbqCUbcdnQIgYzcmAVC7iW0IkKPJgu0/0AnLNA8Lmew+HU2CUhbiAZI="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "majianan",
+            "email": "794406079@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "majianan",
+        "email": "794406079@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1903_mjn_1.0.0_1560255153493_0.6278607108903473"
+    },
+    "_hasShrinkwrap": false
+}

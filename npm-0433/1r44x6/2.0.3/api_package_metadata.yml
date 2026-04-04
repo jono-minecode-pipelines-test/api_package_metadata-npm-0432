@@ -1,0 +1,45 @@
+{
+    "name": "1r44x6",
+    "version": "2.0.3",
+    "description": "1r44x6",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "johnanderson73lj"
+    },
+    "license": "ISC",
+    "_id": "1r44x6@2.0.3",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-kPrJNlovw7s7ewDBT1gtBoHS8HcraXWzcImd6VJgu9/BVz4pEVVf0nebViuAjU4G74di4JBVW5szt6VxUJ7slQ==",
+        "shasum": "5373e0278c9a5aceefc3ffbed8be57288fc49574",
+        "tarball": "https://registry.npmjs.org/1r44x6/-/1r44x6-2.0.3.tgz",
+        "fileCount": 2,
+        "unpackedSize": 875,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIElU6t4eZS3d2eGQXSPO+0MMVOSbMSSpsu8MpL+GXjGgAiADTkCN2DpSyvOTpxfou8L/vdT17xHOR4oc7H9lP0UiVg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "johnanderson73lj",
+        "email": "johnanderson73lj@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "johnanderson73lj",
+            "email": "johnanderson73lj@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1r44x6_2.0.3_1683464057095_0.38510232779649445"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,51 @@
+{
+    "name": "1234_student_management_system",
+    "version": "1.2.0",
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1234_student_management_system@1.2.0",
+    "maintainers": [
+        {
+            "name": "madiha-ansari",
+            "email": "ansarimadiha881@gmail.com"
+        }
+    ],
+    "dist": {
+        "shasum": "6f3d323d8268dc9014068adfff6a90b5da96b8b2",
+        "tarball": "https://registry.npmjs.org/1234_student_management_system/-/1234_student_management_system-1.2.0.tgz",
+        "fileCount": 4,
+        "integrity": "sha512-YNQCuZXmGHn3Up/HcFP9oUzJunTc6Qw18gouXDpNDSu2iN1XDYlO10melX7LDvAgP2vbOZqMs123PdusK4kW9A==",
+        "signatures": [
+            {
+                "sig": "MEUCIEKphJkbS4SJgFR0keJESjVZISittHyuI3KEoMzdhL//AiEAwNirVPCqJusLUpPFa9WYNfX5Q+3WaTIhrBm8G/DMHFc=",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 17321
+    },
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "_npmUser": {
+        "name": "madiha-ansari",
+        "email": "ansarimadiha881@gmail.com"
+    },
+    "_npmVersion": "10.2.4",
+    "directories": {},
+    "_nodeVersion": "20.11.1",
+    "dependencies": {
+        "inquirer": "^9.2.22",
+        "@inquirer/prompts": "^5.3.6"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/1234_student_management_system_1.2.0_1722686608295_0.7012357746462481",
+        "host": "s3://npm-registry-packages"
+    }
+}

@@ -1,0 +1,45 @@
+{
+    "name": "1266ssm",
+    "version": "1.0.8",
+    "description": "",
+    "main": "hm.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1266ssm@1.0.8",
+    "_nodeVersion": "14.15.1",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-GAjtYpLt9ee149wipUQrCioaqfod/4CB6KcKPDhjXxDfYRB0peUTGGJAUkqEqBZXZ2TNfCaE8ChVUIQYPoPinA==",
+        "shasum": "d49a1372279a417c2c402bf77ccbcec62680a6c6",
+        "tarball": "https://registry.npmjs.org/1266ssm/-/1266ssm-1.0.8.tgz",
+        "fileCount": 6,
+        "unpackedSize": 2202,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJf7E0HCRA9TVsSAnZWagAAgzMP/3i7Qx8caJuHb29xjm1f\nuWKGdRbVO4RaXd3wqs4iLdwaQaFa/bMsQJJeQ1cLjXErCl/q32Be3rpJaDdq\nv4FXGx34ysbXwm7XQxtLV3+DjwFcKVWDx/acRX+TPLG/46yCf/7plIlGugfl\nPmsJpNkCludw3NF0mHtngfidOGUc4Ja3pCtz+RMemJmlgIoSeTZPxemjebwA\n9Qvy/yybaqypUQPVcIagV1UR00ph9K6KrHCGoXzoJ4KQMPJFgT9giJkZ+YWc\nCiDqNjrTOLpCLmrLl+XZYx+2NjXoLe0rsXrEl86iywiZNYiD3XkLJzL1iGWd\nbhW40KNyp0AELpM0JEKC/1mO/8t/w+MkNbjADcb7V5uldN8w8/6jLfeF96oy\nrVVlf8c2a1N14AkJGHuNDdNSkSM7oOfnODCT3T7xB/z2aON5d0YXf82MI0Pn\nZEHYIYd5ljfy72U5CbBLdF+f8hRxKlmc4E+N8NNuN1zM9h61HNH2MFyHgZEJ\nbp/takrdpdoWlTGQN1lUGV51XJrEUSojQCfSW3PMqGFsCbPDY80Buw99sTn4\nJDoddEClLUao34DUCiLVa/vkWNcGj7687Uur1+syJeJ02hkce+/IRd/rB+zI\nCoyFbd41ZW+8Bh5TmW6jY7WlsRwdGZHQfjW3FXFaomf8mxEInzmzulbrqDUg\noOFE\r\n=F9ls\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIGUJNLWugbYCqsX/2d8HKckOpP2iUpCEQUPSGkhdt4F/AiEA+xpI7V1DYQAvpJ62gzTu70QHR3gtEMKiINkisFN+M8Q="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "chenminrui",
+        "email": "chenminruai@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "chenminrui",
+            "email": "chenminruai@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1266ssm_1.0.8_1609321735229_0.06607699507266096"
+    },
+    "_hasShrinkwrap": false
+}

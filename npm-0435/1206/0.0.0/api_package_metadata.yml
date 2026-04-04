@@ -1,0 +1,48 @@
+{
+    "name": "1206",
+    "version": "0.0.0",
+    "description": "",
+    "main": "dist/app.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "engines": {
+        "node": ">=6.0.0"
+    },
+    "author": {
+        "name": "Emeryao"
+    },
+    "license": "MIT",
+    "preferGlobal": true,
+    "gitHead": "a3747a71c5d7b9df0adcc9e2b960fc4a346a1ae8",
+    "_id": "1206@0.0.0",
+    "_shasum": "1b5d5840b37f2a6da332b3579ee17caf14e60d4e",
+    "_from": ".",
+    "_npmVersion": "4.3.0",
+    "_nodeVersion": "7.6.0",
+    "_npmUser": {
+        "name": "emeryao",
+        "email": "luyao1206@live.cn"
+    },
+    "dist": {
+        "shasum": "1b5d5840b37f2a6da332b3579ee17caf14e60d4e",
+        "tarball": "https://registry.npmjs.org/1206/-/1206-0.0.0.tgz",
+        "integrity": "sha512-o+pdcM9zsmAe3zGej7tNWGC2ifkBVVeRzjg9148l+YVkrDRzgx6joAPZTkp56BqCusUX3Ii/98IgJSRl6Fvbmw==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDSlr9Hv2NSF4icvLTXhhSZ2EKG8Xw2PGw47dsFh+XNYAIgboiYuHT+Mj/yLlTCLLL2iYIrY6WF905dkoBSKzfMXco="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "emeryao",
+            "email": "luyao1206@live.cn"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-18-east.internal.npmjs.com",
+        "tmp": "tmp/1206-0.0.0.tgz_1488262438058_0.018381163710728288"
+    }
+}

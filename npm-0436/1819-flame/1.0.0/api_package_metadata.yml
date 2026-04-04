@@ -1,0 +1,63 @@
+{
+    "private": false,
+    "name": "1819-flame",
+    "author": {
+        "name": "eric"
+    },
+    "version": "1.0.0",
+    "description": "\u6b64\u9879\u76ee\u4e3a\u5b9e\u9a8c\u5ba41819\u7684\u4f20\u627f\u67b6\u6784",
+    "keyword": "1819 flame",
+    "main": "index.js",
+    "license": "MIT",
+    "dependencies": {
+        "commander": "^8.0.0",
+        "handlebars": "^4.7.7",
+        "inquirer": "^8.1.1",
+        "nodegit": "^0.27.0",
+        "ora": "^5.4.1"
+    },
+    "scripts": {
+        "tsc": "tsc"
+    },
+    "bin": {
+        "flame": "index.js"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^7.3.3",
+        "@types/node": "^16.0.0"
+    },
+    "gitHead": "e31dc0fc2f113f6d6491010be5ee194ca9e45afb",
+    "_id": "1819-flame@1.0.0",
+    "_nodeVersion": "14.17.0",
+    "_npmVersion": "6.14.13",
+    "dist": {
+        "integrity": "sha512-ilaV7hbS/IKT8+taM0x6vzAAUkjJx2+/kvzY+G6qvbfscTuQcE1dFfw9bDJlsGqF6cxA3dN2H7yzZOlBwSDWeA==",
+        "shasum": "2e95a170f4d9bf936ecce7d848e5a07c78130cba",
+        "tarball": "https://registry.npmjs.org/1819-flame/-/1819-flame-1.0.0.tgz",
+        "fileCount": 6,
+        "unpackedSize": 80298,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJg5nfzCRA9TVsSAnZWagAAME8P/0206lBzxIA/f2681hRu\nB7vuOovwEvAImxdyKFYDnhJW9Atwus09DXqp9FFgkaL0reE0jYijQ3/F5Uhq\nu7pwAP39tey4ATbA+AHs5AqpWwUyzdbAJGyf+i8azfbI6ZzoOBYA6ArHZzNr\n4Z0SzWgXL8JTj7Ix9n9DjURjKRV/LqVO808Iz15lrGOEIUlKNhxjoqTnazBu\nw4qUM9c/6crGFzzsceualPVS79now5/XSzW6gMb7BuDm//ZByrGfkqoD42hm\nxla0QWcuAN2pwpp7OO9YvAgimwVbSh5sxLDPkuN75nMm7bZuaOcSEA8HvafT\n5AilSqUocHPxq2ucaOsibjOPb0k4CeLE0Mp2VzbJbXEcHof10GEZBohj+rnF\nEEfK+Iyjx5+pmPINky3pCYjfue1nYnBU1EQYTzTDxSXu1kILVL5YpFq6tKXm\n+kkuS3TW+267W3WT2EI10HTP1e0okNhpq6qimI4ndIBfu8cjuLar152+covO\n9qsX1t7M9zvo98BQCeAdyiys84zknhQOJ9rO7zocmLD9GJuZYqQdO7opN2e+\nvE64UlTol+Kq2VL0eWF018V1k0k1K8H67IH+vsYI6Z8VPNOHKWGigTAG93nk\nDhTyqOR4kBjVu1Z/bzZhRDWmf4O9dQvC+Gmj7rqMm9gFIwlOEzSthv/3PiZD\nazcW\r\n=NFll\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIFtOCGL6e5HXG/xEKsoemsIFXE1ZEV56pqW/UfqyfHNAAiB0g2FKusRBedwLEtiN93DYh69EbzxGftZpB59QKr/xgw=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "qccccc",
+        "email": "896853205@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "qccccc",
+            "email": "896853205@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1819-flame_1.0.0_1625716723354_0.8992154787317208"
+    },
+    "_hasShrinkwrap": false
+}

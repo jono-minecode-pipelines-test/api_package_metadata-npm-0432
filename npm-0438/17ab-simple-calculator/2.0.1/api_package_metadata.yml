@@ -1,0 +1,55 @@
+{
+    "name": "17ab-simple-calculator",
+    "version": "2.0.1",
+    "description": "Simple calculator is being made using Node.js, Typescript and Inquirer",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "17ab-simple-calculator": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Muhammad Hasnain"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "17ab-simple-calculator@2.0.1",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-8L7vu2vV7lTb9Q1mb/zkvl48yyGJL+mB7uMlCXxNqX35OXEYbf/WF5NpcCmWnXPGi0DrlWiiD3mWMLiRk3ql3w==",
+        "shasum": "da14deda470f3b6b89086e79f684473d42b8a01a",
+        "tarball": "https://registry.npmjs.org/17ab-simple-calculator/-/17ab-simple-calculator-2.0.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15215,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCyuHK71RmR4eXcVx+Fi4NeQ0hLHdeiynygCjatGaqwIwIgAQaqoq6AoQ8dbyGSsnOuz5+WTH/+OwYiMnoLcd1q1eA="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "hasnain17",
+        "email": "onlinehasnain480@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "hasnain17",
+            "email": "onlinehasnain480@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/17ab-simple-calculator_2.0.1_1711023126323_0.005832530692094551"
+    },
+    "_hasShrinkwrap": false
+}

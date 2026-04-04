@@ -1,0 +1,45 @@
+{
+    "name": "16pb2d",
+    "version": "1.3.7",
+    "description": "16pb2d",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "robertwalker74js"
+    },
+    "license": "ISC",
+    "_id": "16pb2d@1.3.7",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-uQOPmGw6tThZm1mxoi9gY34jPzp6wpjPd4WJtT36pnfagohTSdZc494DxJQ/bTD1UILoMGNCo7JrzCQr262EGQ==",
+        "shasum": "4f3741c074ec83f5ccb607289d10c6e5956a0603",
+        "tarball": "https://registry.npmjs.org/16pb2d/-/16pb2d-1.3.7.tgz",
+        "fileCount": 2,
+        "unpackedSize": 754,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIDHBLpdUTfrAeTXGkOesK7n3h12tyv0qZWGaf/ahhQIXAiAwr7YrsJLIw/0Ez2y0uBAevB5Qi/TIFryQCTUPw9fDQA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "robertwalker74js",
+        "email": "robertwalker74js@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "robertwalker74js",
+            "email": "robertwalker74js@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/16pb2d_1.3.7_1683457151893_0.7768571379783591"
+    },
+    "_hasShrinkwrap": false
+}
