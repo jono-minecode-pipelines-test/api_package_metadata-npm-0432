@@ -1,0 +1,48 @@
+{
+    "name": "03-custom-clh",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "03-custom-clh@1.0.0",
+    "_nodeVersion": "14.16.0",
+    "_npmVersion": "6.14.11",
+    "dist": {
+        "integrity": "sha512-n3qryzjIZw4Su9RlQ5dedS7eVvf+Lt38MrjW+PuIHZhf26A+gqdZ4r3Ng0nAFdHc0+ymwY9JU0paZlRd2nQT3g==",
+        "shasum": "ca68c3221c814aaa5add15a42879c08a30ba387d",
+        "tarball": "https://registry.npmjs.org/03-custom-clh/-/03-custom-clh-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 492,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCjKKq2Cl3OzzUd5BhaM6uLZWWv17cGQ/ZVu0I5PVABYgIhAO8l8UNUzlZoTn5GjMPRIjn2fhiw15RTSpv/QLzpVdWi"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJi5jPTACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmo15g/8DH7vHP7xk0FWHWx15fViEJECN5PyRLb39kTdZiIwEc+VwDBB\r\nhP8aSor3vfhUmsCDEEyuLH78i8zCWXAerPnBrYKvYkuPJOCXh6tabyp/Jusc\r\nZqHtFE1bE5Q/TKnKa5z9QoDOcdn9jn0vxIRQurix8Aa6m48spNx7LRDskPb2\r\nzVxqZ8CI3VUb+O7fW1TlwoU/breUxXWSUKwiLz0sFFb2wfrSSQiMveMFsSEn\r\nKfmMKnp1829hETkclML8/lQ8X7I+EIuxNE3WA0E2NbCFlx7tNBnl7JXLn1yt\r\naBXzB3jZ+uDaonhSXrjCz4WbJ1vtSG2KVuoENJl7kQCNlYanXMxQl3jyxqUd\r\nQSIAfoDuokBhS+1R1+ZtVWrPFNTT9FJ9fBKBKK9Tpp5gdJWCLSkRao5AP4Ky\r\nlS0QeByWsnTCs8Gb9IuFI13vCKO0MCA7ISIJZTpMqZPxoDcQgFsc12wXPxmX\r\nAcdGvZ7L7yy0eaXWeLCTpiBxA9bzOYj7Xn73h1jR65G8J/43r4gZ5RtR9Dxl\r\nMRz/mWOPkP06G3fM5rh2ghAoaJRSinoZOh4sKEZfNA/++0UOk58928FUNjU9\r\n5mN1zo2CSZ/vnnKAZI8W/afttWblOGNtQcMLKWpo68iD6oyzMu4n8kNhLJVo\r\nUxMSbUXQKyV8Dn51Bc0yR0Bty232Q1DiHn0=\r\n=QdD5\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "caolihui",
+        "email": "972152412@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "caolihui",
+            "email": "972152412@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-custom-clh_1.0.0_1659253714778_0.5333448988784548"
+    },
+    "_hasShrinkwrap": false
+}

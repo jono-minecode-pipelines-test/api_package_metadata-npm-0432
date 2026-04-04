@@ -1,0 +1,45 @@
+{
+    "name": "02npmxiaoli",
+    "version": "1.1.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "02npmxiaoli@1.1.0",
+    "_nodeVersion": "12.9.1",
+    "_npmVersion": "6.10.2",
+    "dist": {
+        "integrity": "sha512-HdGXPv+UEwIwcV8XRng2CsdQYnLpYamJJ1q7BnQ0lzdyj9V0epyS/6IID94zy+CNpa9Mu/KzmzoTaSHVVz5l4g==",
+        "shasum": "29391435bc41233cf7b6ba04d9890045aaddac4b",
+        "tarball": "https://registry.npmjs.org/02npmxiaoli/-/02npmxiaoli-1.1.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 309,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgo6aKCRA9TVsSAnZWagAArWcP/3AMz7rNrGL4vMSRXXXc\naIwDDS16PysFqJyoU6WR9qJ785qeoqaSstWAS1uAOT4CQ8UuP1rH1TS9y096\nYmtEZxVVRzBpOC7msvZVxQrD3wXRx73rC9ZGzMHTvLOK6r3pOGP8ngI8y2Rm\noiGpoj5lFzdrfYctUenP37eRCQ5FHyMA864amYPI1xxsOPh3JJrBEnZEst5y\nO3Jg3bucHJVtLXTnCH3EylgnqastsgDq3qugcCzRXyxjDqc56534vaeAn6X+\n4UjynurKk8uRivmMvgii5LSw1KpbTbzNE7/V2Ta3iSJ1zTc1eoNn6xHIHhEB\nf6DMutbPzflXJEMgOoH7j+e6ZGYNI+ILNyGLPO67LI7J8CtefARMbL9T99US\ndjNI4jZHyexLu6iKjq/TCuO72N52KrFJkc0EtJ1ayyOFvXvafaUK/6dxLUQX\ndtKefVZmldZOc+nqgHR54sN8YosFj9uVrTbbdNfwCvkP2mXiiHo31jgDJE1O\nvFp1E6GFkPeFBGkkbvpmJ17mKLKh/MO0Sfn19hFYcEMGi/TPCLptoKe5KN4X\nVFwH02r6HxkpkvNt9bu2J9/w4kl6FjS9zP0AkFlq3sOKuF7S+mDHbB3F3oqj\nF8zIkklKuJLFuLXMLD4S83BjMj3vwU6la6j/KD4RwuVtjKyAjmCHxejS6KhN\nVX18\r\n=Gq+Z\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCBs0QIRpRY/lCLvNIPncC1eVmkR4Erlw5guU+L1s2WCQIhAI3MErLxfvr/NmNPM0fcBScYXUQcKsA0iPaqhbE27EQD"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "liangfeifan",
+        "email": "714345424@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "liangfeifan",
+            "email": "714345424@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/02npmxiaoli_1.1.0_1621337737994_0.21122993114126465"
+    },
+    "_hasShrinkwrap": false
+}

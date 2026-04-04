@@ -1,0 +1,42 @@
+{
+    "name": "--save-bundle",
+    "version": "1.0.0",
+    "main": "index.js",
+    "author": {
+        "name": "RealPeha"
+    },
+    "license": "MIT",
+    "_id": "--save-bundle@1.0.0",
+    "_nodeVersion": "14.18.2",
+    "_npmVersion": "6.14.15",
+    "dist": {
+        "integrity": "sha512-qILrZsflVvUvyyrEvIHljPveitKk/msV7zLON/a8iVYjuuyM3rsPSDdsH1AIvoRXliVFGmYOlp+c2ovc3KcRbQ==",
+        "shasum": "6c6b4dc65df4735e9c5c42f19af0e44558ccd988",
+        "tarball": "https://registry.npmjs.org/--save-bundle/-/--save-bundle-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 141,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJiNPdkACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmrZPg//YEg4d6A7L0v1i7y8q/t/766LSkkX8BLufGg1xZIa/GY2x0bA\r\n+t+/xIAAl1w/oaecMS4TeMt7q0bGm6cHxfcCWVOHd8urtGSv0iZHH7QSZ9gH\r\nh2SbAuFEnu4/YohrO6x5L//QJAT3vZWRNjdMJdSI7buemrG25fbjVyoV5VNa\r\nnQ0plpCZBZrQGF1lX8JLWgmkQTkvvBCRxxUvSOrMkjBnHZGPdurckNyy4lgv\r\nTlhKugrRFfJIw8LLi7B8sLS1HGTyXmQn2dEt0dL0WxDnHBkNdex8DVAEHm+C\r\nnju4Ukkbf2xBs2KKLeaHt0tgB6uCnwYlz0hZxcW4EHVYgrzfLcE1F9nv/aZE\r\nzm+kuDHOvULAVv7m3oZQi/ZXJEwheTAq6AGXkqRp7AskM9iZmK54df5z/kcc\r\nyzp/U4VBr9G3uOVT40opUIUY7jbthIINTDkuoi7td8/lkyFvd8ZCtpIA1U2n\r\n2CFi0RDFmK1t/W0Wl0L2twQypqVJtla+jEm8gHN9IfE8UQEoaW3wLC7M+u2y\r\n/Ssx17F8qPQtOMsVpiYYV1gf1WtlYbtQWiVucakG77d2G6akENFFmjtq/INI\r\n9BPCgfw6fSFBPaREbqG3HUev+8ojxqZnAh24yh1wN/3ndglU0Tmn5v5vZLdk\r\n4A+mw2xt9d3/zTTQ6ZxTLsx5OS0UhJ5D8eg=\r\n=UdFE\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIA2e3I/OGO8b2WvfznIl0tortxSRPcJ4weQ2cBITWrC/AiEA0unGHnH5tT6/thrfSO2oA/9iJ9Z+9DyKPoz85GU2+HY="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "realpeha",
+        "email": "real.peha@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "realpeha",
+            "email": "real.peha@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/--save-bundle_1.0.0_1647638372727_0.7853142155655748"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,55 @@
+{
+    "name": "04-af-contact-num-cli",
+    "version": "1.0.0",
+    "description": "This project store contact numbers",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "04-af-contact-num-cli": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Ismat Fatima"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.22"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "04-af-contact-num-cli@1.0.0",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-hOnqPwBGXMuEGG//tK+GDALTpGR28u7Gz1S5+4TtzWJoteDpD+p/6bNIVrT4wiuvti8xTNdyi2dR/fwdoNhDMQ==",
+        "shasum": "c35bccbcd6e813230a4ae38dd0441ea14efb4de3",
+        "tarball": "https://registry.npmjs.org/04-af-contact-num-cli/-/04-af-contact-num-cli-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15952,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCWbKMn6ao+jf3yeqt0yG5FChGr0EUWDmsenEpmsFch/wIhAOJZAPm/v9mxGFIT4cf2hqgvPqt25h9x+y6HwG93eAsP"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "ismat21",
+        "email": "ismatfatima213@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ismat21",
+            "email": "ismatfatima213@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/04-af-contact-num-cli_1.0.0_1716987473350_0.9984692504892936"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,57 @@
+{
+    "name": "002-cli-number-guessing-game",
+    "version": "1.0.0",
+    "description": "this is cli base number guessing game",
+    "main": "index.js",
+    "type": "module",
+    "publishConfig": {
+        "access": "public"
+    },
+    "bin": {
+        "002-cli-number-guessing-game": "man.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.17"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "002-cli-number-guessing-game@1.0.0",
+    "gitHead": "d36c9b4f661a6968c04f9407ed7803b3735ee49e",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-gnNIhmmBG6xYYqIR5Bre3DpQ04nZVpT4UJatOlUsqjiozr9SrOhJEebqB+B0HtDDpfWKzVUNxUeTyUgr/yE5WA==",
+        "shasum": "334e344521004dcac6dd0dc669fb1f367fc453de",
+        "tarball": "https://registry.npmjs.org/002-cli-number-guessing-game/-/002-cli-number-guessing-game-1.0.0.tgz",
+        "fileCount": 5,
+        "unpackedSize": 14218,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIB8ZgEzyP/+81XWaHWR38spdJvo5CbnN5lwoqoEmR2bsAiBBUZM3DqQUsahfQdU6vin7wGbHJXlLYU6G3NZDDaAmLg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "muhammadusamakhan",
+        "email": "usamakhanmuhammad6@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "muhammadusamakhan",
+            "email": "usamakhanmuhammad6@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/002-cli-number-guessing-game_1.0.0_1712587138761_0.9562153804317364"
+    },
+    "_hasShrinkwrap": false
+}

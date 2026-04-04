@@ -1,0 +1,56 @@
+{
+    "name": "00p09p-amy-object-orential-program",
+    "version": "2.0.0",
+    "main": "main.js",
+    "type": "module",
+    "bin": {
+        "00p09p-amy-object-orential-program": "main.js"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.23"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "00p09p-amy-object-orential-program@2.0.0",
+    "_nodeVersion": "20.12.2",
+    "_npmVersion": "10.5.2",
+    "dist": {
+        "integrity": "sha512-5ayNMp/kHacYhLYTKUQVZgxWeiCEjezLDk/kUDA8qCgGRFdveJnqcZIzj5C4BVxQOwpc9QchUB9i8EWsSrE3AQ==",
+        "shasum": "a687833e99003f26765ace2644938983d74e738c",
+        "tarball": "https://registry.npmjs.org/00p09p-amy-object-orential-program/-/00p09p-amy-object-orential-program-2.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 16305,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDKrXd31NZnepXHdF8e7XVvAhcxCPNWpqn2XqlemJHMOAIgcMMpIo6iKTjH97D7hQXnHIE6SBJZ3Zp92dfu4XnfYNM="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "amy23",
+        "email": "sania.naz987@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "amy23",
+            "email": "sania.naz987@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/00p09p-amy-object-orential-program_2.0.0_1718049208262_0.8748920103770423"
+    },
+    "_hasShrinkwrap": false
+}

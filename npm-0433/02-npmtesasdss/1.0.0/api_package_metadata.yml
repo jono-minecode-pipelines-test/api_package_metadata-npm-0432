@@ -1,0 +1,60 @@
+{
+    "name": "02-npmtesasdss",
+    "version": "1.0.0",
+    "description": "",
+    "main": "npmTest.js",
+    "scripts": {
+        "test": "node te.js",
+        "dev": "gulp -v",
+        "start": "node te.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "axios": "^0.21.1",
+        "grep": "^0.1.0",
+        "underscore": "^1.13.1"
+    },
+    "devDependencies": {
+        "03xdscustom": "^1.0.0",
+        "gulp": "^4.0.2",
+        "jquery": "^3.6.0"
+    },
+    "config": {
+        "env": "1.0.0.2.3.4"
+    },
+    "_id": "02-npmtesasdss@1.0.0",
+    "_nodeVersion": "14.15.4",
+    "_npmVersion": "6.14.10",
+    "dist": {
+        "integrity": "sha512-FWsQNPtMp6TQl/KFz6VxnPWXHPVDC3fsnW1pJqxMt9I2ehGc5vafanhmlb+ZEx+98tSXFF82wMts9MwUF+TNCw==",
+        "shasum": "8700b4fabdc479399049d37b13d293e7921dc43d",
+        "tarball": "https://registry.npmjs.org/02-npmtesasdss/-/02-npmtesasdss-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 978,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgfmFxCRA9TVsSAnZWagAARTcP/2iNicQ5aHP0SVBl80b3\n4wymP4g/WfP2jcT2ZT9TACk/PzHv2buT+4dfCiP6oEInh3P9oLpn9vbb6fn1\noLyuFNH57TccrgdAKzte/60VwgaSz3LAF92+ug1RU7PR6XQHtcPfGCuRCaKa\niKqM9RCh9oc3ACIysS1/8dcM/EmzZul5d7sXYRSawvvLTN0pJT+FNwOaVC7l\nHYmZflE6UiYHr7/haIh+7g9lj7TUhnVV1IX2cLyl3ClUZ7DVCWG8JVyeIKHt\nSDpBE9+AhVH4AvEFNUF8wyHjJ1w4NGfM7cjkwqUmvNpo7edJfgTiEDoeN2hG\ntUWVNH0uSUUhkRSRvn4P07HGzzg/tgz0lgMStkHw/hzOZdN3Ex+WTLaSAEjp\n8V3dI6a2cwdgXPN0wlIccAXH2YJq56Y8ojygER0ZRM4TBCUtvCIBXGa/3r+9\n8fq0GJBgo5lAMUD5xOdC2qUMWr8T5eujw/mhKhe3lQeIA+UBlvMFnibrMx1u\n0rCbyQ8jhnULnvBjemlvT8UwzOvX2W4PD0QKuf8IsHQRWTrgUlVYeIj0nPbu\np95J8gTKtnlgcVOnzbJ0uldNrG/ZSbe/Ya0wzRZVbLZlpgI7MRBIrB5656eK\nk1mCrPjh+u26wONaqsRWGPj6RtfDeVWQ18hy8I+jaONFgjxm8HE74xDOWM7S\nwycB\r\n=mpN0\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCas+IghcKzFO6cv2ZL2MzodOS5d+jZhkwabd1l0MzbVQIhAOHpQkg7ED3stvjBcPF1RRzrWYYzQUVh0s2HWPVyLTtr"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "xdsxds007",
+        "email": "337983856@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "xdsxds007",
+            "email": "337983856@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/02-npmtesasdss_1.0.0_1618895217360_0.7489032535238396"
+    },
+    "_hasShrinkwrap": false
+}
