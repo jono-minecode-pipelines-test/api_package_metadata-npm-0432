@@ -1,0 +1,47 @@
+{
+    "name": "1-package-yiran",
+    "version": "1.0.9",
+    "description": "1.0.4",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "1-package-yiran@1.0.9",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.3.1",
+    "dist": {
+        "integrity": "sha512-u2iF+0KY+iIXCTSyO2OErpGbzn8sQBESSUiUtNgk9C2M+yzO8/CQ1A+qMcgc9ElF3jRkVbFUOnEB7lwA5JaHpQ==",
+        "shasum": "8c2fcd1d931c942c429750a3170f4fd10dc4e724",
+        "tarball": "https://registry.npmjs.org/1-package-yiran/-/1-package-yiran-1.0.9.tgz",
+        "fileCount": 3,
+        "unpackedSize": 388,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDYzZ9ocLcc7TEia1OckaXTb2N0H17vbLjnO3GdKLeEtAIgaEulgDa/whQ7TrgloOFkZabSumELb3CNsF2GpIRnHVo="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjR4EqACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmrFDg//X0wKH6lBoz+SeMVCRB5WBMCw7VZ/Jhb9h4lSknJRoaFWLMZF\r\neEUQ5f9uip+/WCGYmVB3OCFy1Q0GY8X6tKwU9S3U6ZNwO/B2jxvJ53+ItCFQ\r\nL/FARYFqX9HuDUOIggcsDy4DJpVvZEfAZnJ8Jo2wt3aR5cXwZpObc1clLsbJ\r\nrtFYaHIf0YeCLwSvmWVyTNYmL4UTreohJs3dgEdAiBMrO5JDAW8Fwnw/bFXY\r\nJgOJsLepl6mebZW3yMaTc3pXKoyqEGz1426z7gE0CKmSUI6f99+kpR7gz3xX\r\nImXEZ+x4D4hh9VyX7zib+x5J3YlON7bTYJwdPWoAAsf6WhbtCUjIDmy63KkK\r\nmzJv5l6WK5x58/CRzjY/v71oBypde8KfKF6oRXu2Xq/Q1WK56I6LP0pckEUd\r\n8LuFTxkdkFL4emJsKqMcM0G+osRM/ZkxcotvaW1k0k0wbQXRg4yhznlKU+us\r\ndwIGlZAWMNEbFh/6n3a3XuDp8Y2qW/sKjjyPRqcpHjQL124mpWcqCJOBNeTl\r\n9FcUtYqSvw+mhfPKSwD/tE5wFpo+MDfo1RCIFbYARpTGsGOaAuMoBGeoLt0f\r\nY8TsYnhvfrH4GIpArieqNj8Esb6kfcoL5uIcGR1M3mj76DM+NMyA554YKIj+\r\nwpW6XZbA2D9ZbTtVbNQfo1eZFkicDhn+tLQ=\r\n=SnAi\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "studyyiran",
+        "email": "studyyiran@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "studyyiran",
+            "email": "studyyiran@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1-package-yiran_1.0.9_1665630506640_0.37657515357389015"
+    },
+    "_hasShrinkwrap": false
+}

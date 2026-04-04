@@ -1,0 +1,45 @@
+{
+    "name": "10.25zk",
+    "version": "1.0.0",
+    "description": "",
+    "main": "app.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "10.25zk@1.0.0",
+    "_nodeVersion": "14.17.6",
+    "_npmVersion": "6.14.15",
+    "dist": {
+        "integrity": "sha512-M7uNtLDi+x8gqXpQge9TeakDIhio4A37Yha2KVq6h0Vh2O5ztPCxf1o/wP26o7sBFZjCRZAlPPXLAETqbMT8OA==",
+        "shasum": "7785262cf534a50f28b11ff93c93e4c2dd5d0454",
+        "tarball": "https://registry.npmjs.org/10.25zk/-/10.25zk-1.0.0.tgz",
+        "fileCount": 9,
+        "unpackedSize": 3151,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhueO7CRA9TVsSAnZWagAAWg0P/iCtjNTX/xGyuejTQInL\nSZmzIyg2oDWniIQahr6K3/sqXPnxbmaz6bl0ASvkgu3i69OB0hQkOoi4/YVZ\nzsLyNTRtg0/CmlE2lugwW0jCKUe5yn3YuV4QI3LJ3r8qjsNyYvlbMiU5k+GS\nG4RZmAfdY6xZJwWD7Czah6Pb20rt511S6clAz8hk3Qr5wyBTABuyBUupsDx4\nbqmxJxS73Gad5pWVv+/T5T3NNSc/KDuDemztvhmE9rFPLk5BprXPksJhglh/\nKqZ6SwH2EACv/3P0IbKpOtYwlkh1sFq4+w6WgL0e3h80DDQBD2A2ckq2SPZ7\nBJrFuplcpL1sROWjDMqQPfczBWRHuNju5icrktr4+dcA695B8FVyZFoybMzQ\n1O0I8UXp6sCpkS/Lmbiv4ri16CN9P3jCB2qCG+M7edl/2Jr39XM20ZS120Jx\nJ9cvWJ9NWkByU8Gp115+fCgdLlc73Nn7h0cSDk4DhvfjXkljH7g1RKhmN29O\nVYKg1xbvuyVjaeq/pymRtm2Tx3K/TGy+z2cIPaEwzggUwBuxt6huH97jQTMQ\nTyIa97xoYFVkelnpx8rydTfanBHlF0rravitzaRW7w0zFaZbvXkgDhZ/1KVE\nd4x8wCG+3rzBalKpJ/jvlNne48swL5O4Og9aIkk/IaYh9+a2Qkm+z5JyTRX+\nRpGD\r\n=iVQV\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDYd1U1jYY95pp2xVEMpz/83MY8j4riNEuhaZXqK9EjvwIgdApXNGymdw/z3i8HY507XHrU8+7RfWI+IVa2uKdPa3U="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "huchengyu0",
+        "email": "3046409711@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "huchengyu0",
+            "email": "3046409711@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10.25zk_1.0.0_1635123380523_0.9119947075719248"
+    },
+    "_hasShrinkwrap": false
+}

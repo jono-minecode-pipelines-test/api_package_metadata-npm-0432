@@ -1,0 +1,60 @@
+{
+    "bin": {
+        "genMetadata": "genMetadata.js"
+    },
+    "dependencies": {
+        "chalk": "^4.1.0",
+        "commander": "^9.4.0",
+        "conf": "^10.2.0",
+        "figlet": "^1.5.2",
+        "neat-csv": "^3.0.0",
+        "ora": "^5.4.1"
+    },
+    "name": "0xtools",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git@github.com-0xstudio:0xstudio/0xTools.git"
+    },
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "gitHead": "089d23f1d946eedfa36bf61d409f1e1777959700",
+    "_id": "0xtools@1.0.0",
+    "_nodeVersion": "16.15.0",
+    "_npmVersion": "8.5.5",
+    "dist": {
+        "integrity": "sha512-VmH5ipVhyYANBarWMsYSzhjXVpNrcUWtVhKEK9VmJKFuS5MVF1Wep0P7rFV9iPfy4QacAz+yQTwxeobOBULuVQ==",
+        "shasum": "a8ff886d5334aacbfab3715144d2827245779c69",
+        "tarball": "https://registry.npmjs.org/0xtools/-/0xtools-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 5715,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIAsoi/69meLuWR87oCvFDxk8bVDw3jFkt4llafLscfDoAiBUEs7oFhqD7RYSat2LWEJ34We4p3wZ7TTVEjbq5r7qgg=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJi5XxSACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmq5fA//YTrLmuyvBKN6utzV6KD5JlqYnzrU1ZfPLjtAEYnueTmDg1LO\r\nxqnDuBcoE40LTOKwMBg4hX2VDNspdxXnb1tXZaxbRZIoi87V5GFONxL9byjk\r\n6XpTQu9TDcCTTrqqzLX4YmhIWsXvfLI5Ngyehv+elWWJSGl/sRVzzPOQwbky\r\nPYDUgOYdgOU5qorKeW9NAJXrOWovba3ahrXvL5TxIqqoNfiVkGrMw8rniv7j\r\nXcuJclNyRAkxtUBLb1c0WnGt7PlMOx9BVfLVR9ioQCcLPYiU6LqPiTR3Z4eJ\r\nD9Bmp//m0EN8nDURblqyuLWo3mr/2rbknxNVH/o36HDUBYeuj3Fe6PMBwzxH\r\n3xzObUbIIkEqmgIo2H24OedT8If6YJE7Xziga99BCXctWbSbu2mesaxJtWzx\r\nYj9FwJ0rZBLDZO2q4kCiTPbN9xcww5NH3UHwDSQmCvdnJybBIvy7vYN8m3bX\r\nZBin9+XhEwCr3AEXrak1KjeZW5c33U41icsouHDsMoH+rjqryBq3q9yDubPP\r\nKacJZPpI1a1k/e5NkxtMqXKbRlMMN2TnK3dF0yRbhXYHq6N/yDL5xjy7Fi9v\r\nPbsKHJxpz97K2rQ+qvzOQGJfNm1z53CJV+2ucF77m9Gse1yADl8SPviPQBi7\r\n99ucaVo/QszxpM2piSQb3QOPvXiD9yzD3Jk=\r\n=tH0o\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "0xmadpug",
+        "email": "madpug@0x.studio"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "0xmadpug",
+            "email": "madpug@0x.studio"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0xtools_1.0.0_1659206738415_0.5743937594237203"
+    },
+    "_hasShrinkwrap": false
+}

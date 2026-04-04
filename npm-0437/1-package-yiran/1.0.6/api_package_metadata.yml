@@ -1,0 +1,50 @@
+{
+    "name": "1-package-yiran",
+    "version": "1.0.6",
+    "description": "1.0.4",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "peerDependencies": {
+        "2-util-yiran": "1.0.1"
+    },
+    "devDependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "1-package-yiran@1.0.6",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.3.1",
+    "dist": {
+        "integrity": "sha512-WyYruZtJdmpBCOuapQ4nflbF1bOsa9HiGjC8z5AalZqBSMNEOAw+WWn2xmk2l8bUbCSUsTGffrvEiVXCEtw3sg==",
+        "shasum": "332933456efec21ef6c203ac3dc20d9117db1b95",
+        "tarball": "https://registry.npmjs.org/1-package-yiran/-/1-package-yiran-1.0.6.tgz",
+        "fileCount": 3,
+        "unpackedSize": 424,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIBFBssssp4ciOjo2AyD0r40dVckt4N6mItL4UkvOuO6/AiBVeqHAdmkEDh9nfhFo4U0KCye1GSda3epm5Zo4uecu0Q=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjR3XQACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmrCLw/+KjOPKytBA5TKS6wCaErgiN/KfUpV6sk1FWq0e3Hy34gUIIAb\r\nzoEcDVy4by7w4hBX+Ri644TVG3zpafGEkCL88/71Z1K3gFAOhlsLmi4SzU0g\r\nD2S73M8Kk9uK0Y28AajzKs9x0dqSe48pz1L+QposvuLYHIpTa0y5A65G1ume\r\n4gTSmFKySs5Ux5H9KinkUcSsSZUNXIwqFHkS3iLeXbH+WkeGejKxQu+k6mH3\r\n6aSOllFobgiB+rgriFTmeDJ5Agk40175/cRDjUZBtmp6ldthmjNMMCdQOMeH\r\nV/n4SL6EZwwTT39xQus2H1dx8gTsMc75AtBaqYqgPBp8uqAgR9rpoElffOdR\r\nGmM9FbFPTKxpTdrhel8LVMEN8GMPNJeQ3QIu8nwM/HfoWZ4EqtlfWeb4Ntlw\r\ncZFuGWaKlLjORrWQaX6ClIMnk4NOtEm8d/+2T086yH4LxImM58+P2mDgRypr\r\nfO9/YZ2HgFvQHFsjPBkEA2LP648wWIzoE8iJ/KfX7m7FuGeUiZEJ7awU2zMM\r\nXkHZLKV0OP//8pPmyzPCex39w3jZjtmyoTx8B9hXJCDNRFNFFEHd5gJzw9vd\r\nK5NyIMqf9C2tre+fhXQBlFJzgPeJipriOhz6UeozIQzhuXxjCDAsYgCI1HAm\r\nlMS+NW+rXxVJdJK4fRtMJsWRXJJ6mObgnXQ=\r\n=JU+E\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "studyyiran",
+        "email": "studyyiran@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "studyyiran",
+            "email": "studyyiran@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1-package-yiran_1.0.6_1665627599881_0.09062662570212732"
+    },
+    "_hasShrinkwrap": false
+}
