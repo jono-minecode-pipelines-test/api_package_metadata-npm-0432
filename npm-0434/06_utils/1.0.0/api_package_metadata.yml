@@ -1,0 +1,46 @@
+{
+    "name": "06_utils",
+    "version": "1.0.0",
+    "keywords": [],
+    "author": {
+        "name": "lwd"
+    },
+    "license": "ISC",
+    "_id": "06_utils@1.0.0",
+    "maintainers": [
+        {
+            "name": "coderted",
+            "email": "734291614@qq.com"
+        }
+    ],
+    "dist": {
+        "shasum": "c9da9b76f084d51b5fa00be2e153d5f3e0529910",
+        "tarball": "https://registry.npmjs.org/06_utils/-/06_utils-1.0.0.tgz",
+        "fileCount": 4,
+        "integrity": "sha512-ibWo4aM6zEfW9RlFzLb/SE6PfcpmtcAH/QW0xOnhiM2H7WB7kVZFUMq94XNjkjNmHiuK3TGa7SIemNLZN2smUg==",
+        "signatures": [
+            {
+                "sig": "MEYCIQDdiQzi2Kt02WZzHEVcyANpXLHKIxis5ISrvMUxQAxh7wIhAItPCnOT59TT7A4l8FksTJs3zXfxEQHg6Hjm7NF9Tdeh",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 450
+    },
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "_npmUser": {
+        "name": "coderted",
+        "email": "734291614@qq.com"
+    },
+    "_npmVersion": "10.2.3",
+    "description": "a utils funtion",
+    "directories": {},
+    "_nodeVersion": "20.10.0",
+    "_hasShrinkwrap": false,
+    "_npmOperationalInternal": {
+        "tmp": "tmp/06_utils_1.0.0_1741253518225_0.5596576938370532",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

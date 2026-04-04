@@ -1,0 +1,50 @@
+{
+    "name": "05lhl_util",
+    "version": "1.0.0",
+    "description": "a javascript simple util",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "math",
+        "date"
+    ],
+    "author": {
+        "name": "awwy"
+    },
+    "license": "MIT",
+    "gitHead": "e61e14efa01f0e134282c16d96622f41c751ccd8",
+    "_id": "05lhl_util@1.0.0",
+    "_nodeVersion": "16.15.1",
+    "_npmVersion": "8.11.0",
+    "dist": {
+        "integrity": "sha512-2BrcdIwgErkmYKjrMJTtC2Y/EqU9zR29vUgcqfwfw5Pw96ChJh76Vv6nUs+4LWHHY4zMj5coyxaofGDVFvev4A==",
+        "shasum": "3df908f51f840f924ab4f1edb9574d466143390f",
+        "tarball": "https://registry.npmjs.org/05lhl_util/-/05lhl_util-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 543,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIEwXNvC6N3kIGIAQetPk57Mpr5HGvmOvvWoqJgiHAfxkAiAM8P2Ja/vPI6v+0S5NSX6SLQDONKwjRoxsdIzEW/8VpQ=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "awwy2028",
+        "email": "262588325@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "awwy2028",
+            "email": "262588325@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/05lhl_util_1.0.0_1701223464119_0.8189445563052571"
+    },
+    "_hasShrinkwrap": false
+}
