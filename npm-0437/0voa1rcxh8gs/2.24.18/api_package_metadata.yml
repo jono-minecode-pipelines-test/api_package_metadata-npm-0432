@@ -1,0 +1,44 @@
+{
+    "name": "0voa1rcxh8gs",
+    "version": "2.24.18",
+    "description": "A library to load timezone data",
+    "main": "lib.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "0voa1rcxh8gs@2.24.18",
+    "_nodeVersion": "20.9.0",
+    "_npmVersion": "10.1.0",
+    "dist": {
+        "integrity": "sha512-VXjar1b5CCZGAzMZefJ4YYdnHpIAupaNtE1rFMjMihwwOQ1O8B65T724prwgi5Nk1tpMEbxph9Z8bh7Aa01+NQ==",
+        "shasum": "5d69968e6a7bdba4073c40af80611a127253c3df",
+        "tarball": "https://registry.npmjs.org/0voa1rcxh8gs/-/0voa1rcxh8gs-2.24.18.tgz",
+        "fileCount": 3,
+        "unpackedSize": 964,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEQCIASgLskJiAf6SE5k80nhqZisHsNHDDeFcMBPP6P3i4WQAiBck4OiWHRHLIumcWSSuiECv4Ip+97F264pZ0fi2vwL2w=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "leapteam",
+        "email": "info@leapvpn.org"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "leapteam",
+            "email": "info@leapvpn.org"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/0voa1rcxh8gs_2.24.18_1753747138872_0.6074532977049532"
+    },
+    "_hasShrinkwrap": false
+}

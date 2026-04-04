@@ -1,0 +1,45 @@
+{
+    "name": "0xln5o",
+    "version": "3.3.8",
+    "description": "0xln5o",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "richardphillips11qa"
+    },
+    "license": "ISC",
+    "_id": "0xln5o@3.3.8",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-sVlC8WToqBfknVIhTXdFlS8A5iMCGi9VjJgGqvohTlbY+baYoVGArl5aJ36OQEakKJ3ZZ+gATOB6jqQM4u0N5g==",
+        "shasum": "140bcc211c822d5d668a9ba623e958a0d849e225",
+        "tarball": "https://registry.npmjs.org/0xln5o/-/0xln5o-3.3.8.tgz",
+        "fileCount": 2,
+        "unpackedSize": 830,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIFN2Yzr0qKiWPL/6ZREp3axXpt/Go0oatVhu0VgPgU4hAiEAjkLtqrj2M257CiNlpD/9Dp94BT4zghRJer56F/TP0FA="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "richardphillips11qa",
+        "email": "richardphillips11qa@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "richardphillips11qa",
+            "email": "richardphillips11qa@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0xln5o_3.3.8_1683454676334_0.4888635923561937"
+    },
+    "_hasShrinkwrap": false
+}
