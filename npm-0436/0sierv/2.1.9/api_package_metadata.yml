@@ -1,0 +1,45 @@
+{
+    "name": "0sierv",
+    "version": "2.1.9",
+    "description": "0sierv",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "paulmartin95tc"
+    },
+    "license": "ISC",
+    "_id": "0sierv@2.1.9",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-UR6a3AT2qWm/w4qhZIcqv5cdApf9uMiuKE56CKxbw6W7ZTR0fKuB8SM410uxBC1O9LCZTrcoSSn9vyK95h0lBw==",
+        "shasum": "3fba816031f4d52166448d4c9c0002687ca3f8d3",
+        "tarball": "https://registry.npmjs.org/0sierv/-/0sierv-2.1.9.tgz",
+        "fileCount": 2,
+        "unpackedSize": 800,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIE1P1UAY2DUtrGhZUtU2BcOg8rnwFJYOWf/z7gZJnUfLAiB5ZqdjgH6EL+TkHguZXyn9Ve+gWNv1Dt0/XTgB1oBJ6Q=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "paulmartin95tc",
+        "email": "paulmartin95tc@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "paulmartin95tc",
+            "email": "paulmartin95tc@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0sierv_2.1.9_1683452680376_0.01864035259490615"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,46 @@
+{
+    "name": "06_zzj_utils",
+    "version": "1.0.0",
+    "description": "utils",
+    "main": "index.js",
+    "keywords": [
+        "math",
+        "format"
+    ],
+    "author": {
+        "name": "zzj"
+    },
+    "license": "ISC",
+    "_id": "06_zzj_utils@1.0.0",
+    "_nodeVersion": "16.15.1",
+    "_npmVersion": "8.11.0",
+    "dist": {
+        "integrity": "sha512-4vtIjFyn+AbVM1lx3Zzug329YifMKTiYuH4kQGMxsaFE1t6UYu1Wd0xqVWVjK+uZ+Vy1D13Ujv8vWvoENHDxVw==",
+        "shasum": "cba03a755eb19798c627f59280823584954516f6",
+        "tarball": "https://registry.npmjs.org/06_zzj_utils/-/06_zzj_utils-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 489,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIBBN/+L0h4t+mp7vWolYtJkcTCXH4WXHEz56wRT5lxCAAiAP1AcI0sm6M8ZPaigBnKv202BXeolkWABIHW5kjK608Q=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "zhouzhijun720",
+        "email": "1175974811@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "zhouzhijun720",
+            "email": "1175974811@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/06_zzj_utils_1.0.0_1691240476860_0.5406760557439392"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,53 @@
+{
+    "name": "0todo-listapp",
+    "version": "1.0.3",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "0todo-listapp": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.17"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "0todo-listapp@1.0.3",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-l1bQFkEE5wXhpOmoWWfej7BqG3fRiMhfmtFU7bU2lOREKd6wdQiZfDOOp65aOoSe+c20gRAyItGaOOArWsTICQ==",
+        "shasum": "c3c6f6d274706b6a25218e5a5a2cc8d655fdb3f7",
+        "tarball": "https://registry.npmjs.org/0todo-listapp/-/0todo-listapp-1.0.3.tgz",
+        "fileCount": 4,
+        "unpackedSize": 13831,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIDlhy0yowJdfYlYUuX0SGoL/vPCdHuc+Vvul6OH4n82FAiEA675UKD8pAHkBdU7bS5j0SUo+oTshf8ZKDcluGOEo+JA="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "m-ismail",
+        "email": "musafirbaltistani786@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "m-ismail",
+            "email": "musafirbaltistani786@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0todo-listapp_1.0.3_1711827358805_0.3265925405950898"
+    },
+    "_hasShrinkwrap": false
+}

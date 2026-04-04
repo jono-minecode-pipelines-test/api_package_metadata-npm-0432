@@ -1,0 +1,106 @@
+{
+    "name": "0desgin",
+    "version": "0.0.1",
+    "description": "> testing\r >",
+    "module": "dist/index.umd.js",
+    "main": "dist/index.umd.js",
+    "types": "dist/index.d.ts",
+    "scripts": {
+        "git:style": "bash ./config/script/style.bat",
+        "commitlint": "commitlint -e",
+        "prepare": "husky install",
+        "start": "cross-env NODE_ENV=development node config/webpack.dev.js",
+        "start:es": "cross-env NODE_ENV=development node config/webpack.dev.js --esbuild",
+        "release": "npm version prerelease",
+        "build": "cross-env webpack --config config/webpack.npm.js",
+        "pub": "npm publish"
+    },
+    "keywords": [],
+    "husky": {
+        "hooks": {
+            "commit-msg": "commitlint -e $HUSKY_GIT_PARAMS"
+        }
+    },
+    "author": {
+        "name": "ruihuag"
+    },
+    "license": "MIT",
+    "devDependencies": {
+        "@babel/core": "^7.19.3",
+        "@commitlint/cli": "^17.1.2",
+        "@commitlint/config-conventional": "^17.1.0",
+        "@formatjs/ts-transformer": "^3.11.1",
+        "@types/react": "^18.0.21",
+        "@types/react-dom": "^18.0.6",
+        "@typescript-eslint/eslint-plugin": "^5.40.1",
+        "@typescript-eslint/parser": "^5.40.1",
+        "babel-loader": "^8.2.5",
+        "clean-webpack-plugin": "^4.0.0",
+        "commitlint": "^17.1.2",
+        "cross-env": "^7.0.3",
+        "css-loader": "^6.7.1",
+        "esbuild-loader": "^2.20.0",
+        "eslint": "^8.25.0",
+        "eslint-webpack-plugin": "^3.2.0",
+        "html-webpack-plugin": "^5.5.0",
+        "husky": "^8.0.1",
+        "less": "^4.1.3",
+        "less-loader": "^11.1.0",
+        "mini-css-extract-plugin": "^2.6.1",
+        "postcss": "^8.4.18",
+        "postcss-loader": "^7.0.1",
+        "react-router-dom": "^6.4.2",
+        "rh-js-methods": "^2.1.12",
+        "style-loader": "^3.3.1",
+        "terser-webpack-plugin": "^5.3.6",
+        "ts-loader": "^9.4.1",
+        "typescript": "^4.8.4",
+        "webpack": "^5.74.0",
+        "webpack-cli": "^4.10.0",
+        "webpack-dev-server": "^4.11.1"
+    },
+    "dependencies": {
+        "rc-select": "^14.1.16",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0",
+        "react-router": "^6.4.2"
+    },
+    "peerDependencies": {
+        "react": ">=16.9.0",
+        "react-dom": ">=16.9.0"
+    },
+    "gitHead": "eeb7e2cb9aa863dc96063913c410b1418f8fe325",
+    "_id": "0desgin@0.0.1",
+    "_nodeVersion": "16.18.0",
+    "_npmVersion": "8.19.2",
+    "dist": {
+        "integrity": "sha512-lOE+J5HyBPUto4lXl1T++FAgbCR3CtAa6ONUeOKzXmCTgn8ReWz8LfyXcnzA8NeMXTD9ufhH/xF+RQqKfYylWw==",
+        "shasum": "ef580b5dc2de491f5f6f5dca7a06dfc1444d6c47",
+        "tarball": "https://registry.npmjs.org/0desgin/-/0desgin-0.0.1.tgz",
+        "fileCount": 148,
+        "unpackedSize": 725237,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCICusTsDNKLcwPAzGdjkZl0dAHiC4JdbRhtGKiEhjS4rHAiBOvZ5ow52zikonkN3ChWlE759pVrzs1qBcrJ+6uPvHiA=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjt4eTACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmqbag//e89Vjfa3Wsrl6PZYPN/UlFHbEu8WJhvjiNvpgqIWdXVq6R5I\r\nWUy6EYhOy8BnKdoiecUpR1zZM9r7+nCqyJCy1LaAh8xyFERroBaWl840gudH\r\nxBcWQA/1r2hf36oRvi4elfHTIpjw1Ladqq4ncV+xC0t0NfXdQ8P8UzvwKizi\r\nVSiEhBiEfLJnW90QDB4GnWEHp4M/XWZQr42L9pAofTsy+2U0OYTrt5vNIXcC\r\nA0lcCnLnYfVMi8QiCG/wV5wQ3MDaKxPSLWFNHJjIIiFKhN3PwrAtZZrWEdG9\r\nwQqq502ZftNO/lOW33FTLD9L8H4IWMdl4FoBY/2Egj3MH1g2tKVE+5SC0LE8\r\nQ4mNzHchpbT457tSI2CZHAq1FbDnTQyVrvHaqrpRx7CILumvBdFjvp33IsT5\r\nm7FKfXnjpAevPAtaLS/i1Rcp43bTXJiOLxQ709mMzC3LtoCTkSzeE16nZp0h\r\nterwLODOim0I52qXKPm0p3p1AdH/vW7JR4ZmUfgYFG5CgYftRd2zjusSBNWG\r\npFk9Vy1wodrvrceMvJU52JAZARtsqwuZrjZwrMFs/1QV8gdgms6E61r4FswX\r\nB3GMAUvx045Tdq2/jp53MjMQ9s6c/KEMUn5KW8pVc9FD52ofCWbEi3koSxGl\r\nj1097mZS+q0oYVGXaLLv8x4jxzvw401bGpk=\r\n=Qoj8\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "ruihuag",
+        "email": "3494242908@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ruihuag",
+            "email": "3494242908@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0desgin_0.0.1_1672972178782_0.4175627690684349"
+    },
+    "_hasShrinkwrap": false
+}

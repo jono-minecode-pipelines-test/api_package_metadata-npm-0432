@@ -1,0 +1,45 @@
+{
+    "name": "0fx7g2",
+    "version": "2.2.2",
+    "description": "0fx7g2",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "charlesmartinez53zq"
+    },
+    "license": "ISC",
+    "_id": "0fx7g2@2.2.2",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-aaHiTXc4+9cnFPYhottM7bPqIVCb7phknXTjSJ1E+Wmn8p8sa3keCulLkdPGOQHH4LqwBorCxjrjnLePJh/itA==",
+        "shasum": "c3f423fd45df0111a8a1119cbc1a2b5aff3278b9",
+        "tarball": "https://registry.npmjs.org/0fx7g2/-/0fx7g2-2.2.2.tgz",
+        "fileCount": 2,
+        "unpackedSize": 852,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIHSoqua8/EhfSJM1W27p2lBSj/NCwrh+wyzlwzC5+1J5AiEAmWpjQgVU1tx/zzbPhLVliazgtbCPdD3viP8wDavus6c="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "charlesmartinez53zq",
+        "email": "charlesmartinez53zq@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "charlesmartinez53zq",
+            "email": "charlesmartinez53zq@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0fx7g2_2.2.2_1683485663283_0.329475379367149"
+    },
+    "_hasShrinkwrap": false
+}

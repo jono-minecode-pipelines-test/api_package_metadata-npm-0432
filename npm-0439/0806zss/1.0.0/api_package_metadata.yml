@@ -1,0 +1,48 @@
+{
+    "name": "0806zss",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "dependencies": {
+        "week1": "^1.0.0"
+    },
+    "devDependencies": {},
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "0806zss@1.0.0",
+    "_npmVersion": "5.3.0",
+    "_nodeVersion": "8.2.1",
+    "_npmUser": {
+        "name": "aneshaz",
+        "email": "sha18210543195@163.com"
+    },
+    "dist": {
+        "integrity": "sha512-mxLdAV9YUqI1vdylgkOD7V8vUnz2M6Wu1Fjnnou+wLQN8cDUY4HhDj6UhTIGdMSVxLLRltdHEfM2Uwwto4HaGg==",
+        "shasum": "15e533bc8901a6faa7623e2da2c1864619b02104",
+        "tarball": "https://registry.npmjs.org/0806zss/-/0806zss-1.0.0.tgz",
+        "fileCount": 1,
+        "unpackedSize": 275,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJbZ6ebCRA9TVsSAnZWagAA5EkQAJJLk5gTxRFk/QGkEWEN\nJj5cssJI47pnzwvafC9ZR+GIREaYFrAsIWCnuzB5oWpPMhCU1zoOUsYsNp6m\nuPdayem6JDYP4c90YJ5UINbvm6ior+JlzAlAAx9rviqfO4kgU1j9nFD4QhDC\nGLEDf11Ovd1wXXB9UAPCuYAH2Kc4Eg/hNdsQZVTem5gktE66dqdrvCDjS16A\nh1Je8GcqsC0208LJ8f/Ng2Zes/5jCHZ5vOf2WUfT7dwZRPhHDaCXkC963naE\nEOYVgc5fEpdUQz7T035Ykn+oxH/EVgVU3pJSUNRJr5BtY8GgRyaAIpsFTyfP\nIG+g1ojdk210jLASKvoNUFnjYHXCoh4K4MkBsrrP2psc68NX6nQZpDK5zv04\na6tHsJUYIUVgjwXarEpdGMJwc+N1vQ4JMoZCFESnEvUdEDIfqfQ1ooUxqsoC\nWmkSyu0D0mSW3U0mkiwQGf8uAecz/DfBAnhVbDp65qFI53rpONtKXB+lN1xq\nhe7jGTnKCB3cH9wRRGX3jeki58kdhyBgcoAHDAH0XcuKvMPNo2Br42IPxa2F\njCDASv3yDLeEQa1ZtdbuRtTqBYYvGOqB9VpI2U5+WzkbvDi3YTT6UWuGSjTq\nCYjYP4fyNOoa9eomZa/jXvaPBRgcVOFyHOvIOOde/81OU8abFxUJ0LuNwWk6\npviE\r\n=gnZ2\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIBYAV/XYu5irpMjKmGwLnWBE369QYaWRYAD32Ig5w607AiEAnpgHvgzjmxrR19TjwQR4wqybLx3VCqn8sREWjbPV6HE="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "aneshaz",
+            "email": "sha18210543195@163.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0806zss_1.0.0_1533519770887_0.27720873686557423"
+    },
+    "_hasShrinkwrap": false
+}
